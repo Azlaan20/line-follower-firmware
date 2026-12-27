@@ -21,7 +21,8 @@ struct Config {
   uint16_t stale_fault_ms = 200; // still no data: fault
   uint16_t stuck_ms = 350;       // time a second, separate mark must stay until its sensor is ignored
   uint16_t dark_ms = 700;        // time with a wide mark until it counts as implausible
-  uint16_t off_centre_ms = 400;  // steering hard for this long without any change: sensor stuck
+  uint16_t off_centre_ms = 400;  // steering hard for this long without any change, or an edge sensor
+                                 // on for this long: sensor stuck
   uint16_t still_ms = 1500;      // pattern unchanged for this long: steer a little to test the sensors
   uint16_t probe_ms = 1000;      // still no change after this: fault
   int16_t probe = 500;           // size of the test, as a position
@@ -48,13 +49,14 @@ struct Config {
   uint16_t settle_ms = 40;       // time after the wide mark until the junction is named
   uint16_t rearm_ms = 150;       // no new junction for this long
   uint16_t advance_ms = 170;     // roll until the wheels are over the junction
-  uint16_t turn_min_ms = 120;
+  uint16_t turn_min_ms = 260;    // about 40 degrees, so the old line cannot count as the new one
   uint16_t turn_max_ms = 1200;
 
   // Lost line
   uint16_t gap_ms = 300;         // go straight on over a gap
   uint16_t search_ms = 600;      // first sweep, the second one is twice as long
   uint8_t max_searches = 3;      // in a row
+  uint8_t max_searches_total = 8;  // since the start
   uint16_t stable_ms = 1000;     // time on the line until the count starts again
 
   // Motors

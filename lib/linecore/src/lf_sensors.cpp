@@ -94,6 +94,13 @@ void SensorBar::supervise(const Config& c, uint32_t now, const Reading& r) {
     suspect_since_ = now;
   }
 
+  // The line crosses an edge sensor within a moment, also at a junction. This check does not depend on
+  // the other sensors: a robot that circles because of a stuck edge sees the real line in every round.
+  for (uint8_t i = 0; i < kSensors; i = static_cast<uint8_t>(i + kSensors - 1)) {
+    const Pattern bit = static_cast<Pattern>(1u << i);
+    if ((pattern() & bit) && elapsed(now, on_since_[i]) >= c.off_centre_ms) stuck_ |= bit;
+  }
+
   // The line went from one side of a sensor to the other, but the sensor never saw it.
   if (!r.visible) return;
   for (uint8_t i = 1; i < kSensors - 1; ++i) {
