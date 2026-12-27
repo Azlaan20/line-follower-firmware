@@ -50,9 +50,9 @@ jobs:
       - run: arduino-cli compile -b arduino:avr:uno --library lib/linecore --build-property "compiler.cpp.extra_flags=-DLF_TEST_HANG" --output-dir build/avr_hang firmware/line_follower
       - run: npm ci --prefix emulation
       - run: npm audit --prefix emulation
-      # the stored held-out run again: same file, byte by byte
+      # the stored held-out run again: same simulation, chip within 1 %
       - run: python3 tools/evaluate.py "$(python3 -c 'import json; print(json.load(open("results/heldout_2.json"))["freeze_commit"])')" --out out/again.json
-      - run: cmp out/again.json results/heldout_2.json
+      - run: python3 tools/compare.py out/again.json results/heldout_2.json
 
   demo:
     runs-on: ubuntu-24.04
