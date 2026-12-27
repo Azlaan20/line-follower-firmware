@@ -1,0 +1,4 @@
+gcovr
+matplotlib
+ruff
+ziglang==0.17.1

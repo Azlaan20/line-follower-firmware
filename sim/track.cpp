@@ -188,7 +188,11 @@ void random_junction(Turtle& t, Random& r) {
 }
 
 void curve(Turtle& t, Random& r) {
-  t.arc(r.range(0.15, 0.6), (r.chance(0.5) ? 1 : -1) * r.range(0.4, 2.2));
+  // One draw per line: C++ leaves the order open inside an expression, and compilers differ.
+  const int side = r.chance(0.5) ? 1 : -1;
+  const double angle = r.range(0.4, 2.2);
+  const double radius = r.range(0.15, 0.6);
+  t.arc(radius, side * angle);
 }
 
 bool build(Track& track, Family family, Random& r, bool gaps, bool ends) {
@@ -290,7 +294,9 @@ Track make_track(Family family, uint64_t seed, bool gaps, bool ends, bool dirt) 
       if (l < 0.25) continue;
       const int n = 1 + r.pick(3);
       for (int k = 0; k < n; ++k) {
-        const double u = r.range(0.35, 0.8), d = (r.chance(0.5) ? 1 : -1) * r.range(0.028, 0.034);
+        const double u = r.range(0.35, 0.8);
+        const int side = r.chance(0.5) ? 1 : -1;
+        const double d = side * r.range(0.028, 0.034);
         track.dirt.push_back({a.x + u * dx - d * dy / l, a.y + u * dy + d * dx / l});
       }
     }

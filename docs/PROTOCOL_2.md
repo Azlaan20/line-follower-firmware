@@ -13,3 +13,5 @@ The [first held-out run](PROTOCOL.md) missed one of 23 limits: in 3 of 2,800 run
 **What stays:** all 23 limits, the simulator, the comparison, the number of runs and the rules of the first protocol.
 
 **What is new:** the control core, a new freeze in [configs/freeze.json](../configs/freeze.json) and new seeds, again from the hash of the freeze commit. The seeds of the first held-out run were used to find the causes and count as development data from now on.
+
+**One change after the run.** Two places in the simulator drew two random numbers inside one expression, and C++ leaves their order open. GCC and Clang built different tracks from the same seed, which showed when the browser demo was compared. The order that GCC had used is now written out. The complete second run was repeated with the changed files and gives the same file, byte by byte. `configs/freeze.json` holds the new checksums of `sim/track.cpp` and `sim/world.cpp`.
