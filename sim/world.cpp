@@ -107,7 +107,8 @@ bool World::advance() {
     bool free = true;  // not at a junction, where the way to go on would be unclear
     for (const TrueJunction& j : track_.junctions) free = free && std::fabs(j.s - s_) > 0.25;
     if (free) {
-      const double side = (noise_.chance(0.5) ? 1 : -1) * noise_.range(0.030, 0.045);
+      const int sign = noise_.chance(0.5) ? 1 : -1;
+      const double side = sign * noise_.range(0.030, 0.045);
       x_ -= side * sine(h_);
       y_ += side * cosine(h_);
       h_ = wrap(h_ + noise_.range(-0.6, 0.6));

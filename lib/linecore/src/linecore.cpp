@@ -339,7 +339,7 @@ void Robot::gap(uint32_t now, const Reading& r) {
 
 void Robot::begin_search(uint32_t now, bool right, bool back) {
   ++counters_.searches;
-  if (++searches_ > config_.max_searches) {
+  if (++searches_ > config_.max_searches || counters_.searches > config_.max_searches_total) {
     fail(Fault::LineLost, now);
     return;
   }

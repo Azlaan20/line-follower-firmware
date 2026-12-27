@@ -1,0 +1,5 @@
+line-length = 170
+extend-exclude = ["build", "out"]
+[lint]
+select = ["E", "F", "B", "UP"]
+ignore = ["B905"]

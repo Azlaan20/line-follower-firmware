@@ -25,7 +25,8 @@ ConfigError check(const Config& c) {
   if (!within(c.kp, 1, 1024) || !within(c.kd, 0, 4096) || c.d_filter == 0) return ConfigError::Gain;
   if (!within(c.settle_ms, c.period_ms, 500) || c.wide_min_ms > 200 || c.fresh_ms < 20 || c.rearm_ms > 2000 || c.advance_ms > 2000 ||
       c.turn_min_ms >= c.turn_max_ms || c.turn_max_ms > 5000 || c.gap_ms > 2000 ||
-      !within(c.search_ms, 50, 2000) || !within(c.max_searches, 1, 10) || c.stable_ms > 10000)
+      !within(c.search_ms, 50, 2000) || !within(c.max_searches, 1, 10) ||
+      c.max_searches_total < c.max_searches || c.stable_ms > 10000)
     return ConfigError::Recovery;
   if (c.route_length > kMaxRoute) return ConfigError::Route;
   for (uint8_t i = 0; i < c.route_length; ++i)

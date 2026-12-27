@@ -235,7 +235,7 @@ TEST_CASE("turn: rolls on, turns on the spot, ends on the new line") {
   b.run(b.c.advance_ms + 60, 0b00100);
   CHECK(b.r.motors().left > 0);
   CHECK(b.r.motors().right < 0);
-  b.run(200, 0);
+  b.run(300, 0);
   CHECK(b.r.state() == State::Turn);
   b.run(20, 0b01000);
   CHECK(b.r.state() == State::Follow);
@@ -320,7 +320,7 @@ TEST_CASE("too many searches in a row end in a fault") {
 TEST_CASE("a second on the line sets the search count back") {
   Bench b;
   b.ready();
-  for (int i = 0; i < 6; ++i) {
+  for (int i = 0; i < b.c.max_searches_total; ++i) {
     b.run(b.c.gap_ms + 60, 0);
     CHECK(b.r.state() == State::Recover);
     b.drive(b.c.stable_ms + 200);
@@ -385,6 +385,42 @@ TEST_CASE("a pattern that never changes while driving is no line") {
   b.run(b.c.still_ms + b.c.probe_ms + 60, 0b00100);
   CHECK(b.r.fault() == Fault::SensorStuck);
   CHECK(b.off());
+}
+
+TEST_CASE("a stuck edge sensor is found although the real line comes by again and again") {
+  Bench b;
+  b.ready();
+  for (int i = 0; i < 6; ++i) {  // circling: 250 ms edge only, then the line passes below the bar
+    b.run(250, 0b10000);
+    b.run(20, 0b11000);
+    b.run(20, 0b10100);
+    b.run(20, 0b10010);
+  }
+  CHECK((b.r.stuck() & kRightEdge) != 0);
+}
+
+TEST_CASE("the number of searches since the start is limited") {
+  Bench b;
+  b.ready();
+  int searches = 0;
+  while (b.r.state() != State::Fault && searches < 50) {
+    b.run(b.c.gap_ms + 60, 0);
+    ++searches;
+    if (b.r.state() == State::Recover) b.drive(b.c.stable_ms + 200);
+  }
+  CHECK(searches == b.c.max_searches_total + 1);
+  CHECK(b.r.fault() == Fault::LineLost);
+}
+
+TEST_CASE("a turn does not end on the old line") {
+  Bench b(0, routed({Move::Right}));
+  b.ready();
+  b.run(60, 0b11100);
+  b.run(60, 0b00100);
+  b.run(b.c.advance_ms, 0b10000);  // the old line leaves the middle while the robot rolls on
+  b.run(100, 0b10000);
+  b.run(40, 0b01000);  // and comes back early in the turn
+  CHECK(b.r.state() == State::Turn);
 }
 
 TEST_CASE("everything dark: fault, for example when the robot is lifted") {

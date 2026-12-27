@@ -1,0 +1,4003 @@
+{
+ "freeze_commit": "182a692efa91a04515e6da81b9e60a22bca5837b",
+ "seeds": [
+  364923553299,
+  364923553498
+ ],
+ "criteria": [
+  {
+   "id": "F1",
+   "what": "Tracks completed, no fault, share",
+   "limit": ">= 0.99",
+   "value": 1.0,
+   "met": true
+  },
+  {
+   "id": "F2",
+   "what": "Tracks completed under each of: gaps, noise, drift, dirt, missing samples, busy loop (worst of the six)",
+   "limit": ">= 0.95",
+   "value": 0.9929,
+   "met": true
+  },
+  {
+   "id": "F3",
+   "what": "RMS distance of the sensor bar to the line, no fault, mm",
+   "limit": "<= 6",
+   "value": 3.922,
+   "met": true
+  },
+  {
+   "id": "F4",
+   "what": "Largest distance to the line, no fault, mm",
+   "limit": "<= 25",
+   "value": 15.47,
+   "met": true
+  },
+  {
+   "id": "F5",
+   "what": "Junctions named correctly, no fault, share",
+   "limit": ">= 0.99",
+   "value": 1.0,
+   "met": true
+  },
+  {
+   "id": "F6",
+   "what": "Junctions named correctly under the six conditions of F2, share",
+   "limit": ">= 0.97",
+   "value": 0.9986,
+   "met": true
+  },
+  {
+   "id": "F7",
+   "what": "False junctions per 100 runs, no fault and the six conditions of F2",
+   "limit": "<= 1",
+   "value": 0.0,
+   "met": true
+  },
+  {
+   "id": "F8",
+   "what": "Tracks completed after a push off the line, share",
+   "limit": ">= 0.95",
+   "value": 0.9971,
+   "met": true
+  },
+  {
+   "id": "F9",
+   "what": "Longest successful search, ms",
+   "limit": "<= 2200",
+   "value": 2075,
+   "met": true
+  },
+  {
+   "id": "F10",
+   "what": "End of the line: robot stopped, share",
+   "limit": ">= 1",
+   "value": 1.0,
+   "met": true
+  },
+  {
+   "id": "F11",
+   "what": "End of the line: longest time until the motors are off, ms",
+   "limit": "<= 2500",
+   "value": 2446,
+   "met": true
+  },
+  {
+   "id": "F12",
+   "what": "End of the line: longest way past it, mm",
+   "limit": "<= 120",
+   "value": 60.2,
+   "met": true
+  },
+  {
+   "id": "F13",
+   "what": "No sensor data: longest time until the motors are off, ms",
+   "limit": "<= 30",
+   "value": 25,
+   "met": true
+  },
+  {
+   "id": "F14",
+   "what": "Main loop held up for 150 ms: motors off after it runs again, ms",
+   "limit": "<= 10",
+   "value": 1,
+   "met": true
+  },
+  {
+   "id": "F15",
+   "what": "One broken sensor: robot finished or stopped, share",
+   "limit": ">= 1",
+   "value": 1.0,
+   "met": true
+  },
+  {
+   "id": "F16",
+   "what": "Motor commands out of range or reversed without a pause, all runs",
+   "limit": "<= 0",
+   "value": 0,
+   "met": true
+  },
+  {
+   "id": "F17",
+   "what": "Course tracks completed, no fault: lead over the sketch from 2023, share",
+   "limit": ">= 0.30",
+   "value": 0.57,
+   "met": true
+  },
+  {
+   "id": "F18",
+   "what": "Longest control step on the emulated ATmega328P, share of the 5 ms",
+   "limit": "<= 0.20",
+   "value": 0.0556,
+   "met": true
+  },
+  {
+   "id": "F19",
+   "what": "Flash of the firmware, bytes",
+   "limit": "<= 16384",
+   "value": 10444,
+   "met": true
+  },
+  {
+   "id": "F20",
+   "what": "Static RAM of the firmware, bytes",
+   "limit": "<= 1024",
+   "value": 488,
+   "met": true
+  },
+  {
+   "id": "F21",
+   "what": "Deepest stack in the emulator, bytes",
+   "limit": "<= 512",
+   "value": 155,
+   "met": true
+  },
+  {
+   "id": "F22",
+   "what": "Control steps with the same motor command on the emulated chip and on the PC, share",
+   "limit": ">= 1",
+   "value": 1.0,
+   "met": true
+  },
+  {
+   "id": "F23",
+   "what": "Main loop hangs for good: motors off after the watchdog reset, emulated, ms",
+   "limit": "<= 5",
+   "value": 0.262,
+   "met": true
+  }
+ ],
+ "broken_sensor_safe_95": [
+  0.9986,
+  1.0
+ ],
+ "table": {
+  "new": {
+   "none": {
+    "straight": {
+     "runs": 200,
+     "completed": 200,
+     "completion": 1.0,
+     "completion_95": [
+      0.9812,
+      1.0
+     ],
+     "progress": 1.0,
+     "rms_mm": 3.769,
+     "max_mm": 12.12,
+     "speed_time_s": 10.52,
+     "junctions": 0,
+     "recognised": 0,
+     "named": 0,
+     "false_junctions": 0,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "curves": {
+     "runs": 200,
+     "completed": 200,
+     "completion": 1.0,
+     "completion_95": [
+      0.9812,
+      1.0
+     ],
+     "progress": 1.0,
+     "rms_mm": 4.562,
+     "max_mm": 15.47,
+     "speed_time_s": 21.08,
+     "junctions": 0,
+     "recognised": 0,
+     "named": 0,
+     "false_junctions": 0,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "corners": {
+     "runs": 200,
+     "completed": 200,
+     "completion": 1.0,
+     "completion_95": [
+      0.9812,
+      1.0
+     ],
+     "progress": 1.0,
+     "rms_mm": 3.45,
+     "max_mm": 10.92,
+     "speed_time_s": 15.98,
+     "junctions": 1182,
+     "recognised": 1182,
+     "named": 1182,
+     "false_junctions": 0,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "crossings": {
+     "runs": 200,
+     "completed": 200,
+     "completion": 1.0,
+     "completion_95": [
+      0.9812,
+      1.0
+     ],
+     "progress": 1.0,
+     "rms_mm": 3.66,
+     "max_mm": 11.32,
+     "speed_time_s": 11.89,
+     "junctions": 1202,
+     "recognised": 1202,
+     "named": 1202,
+     "false_junctions": 0,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "junctions": {
+     "runs": 200,
+     "completed": 200,
+     "completion": 1.0,
+     "completion_95": [
+      0.9812,
+      1.0
+     ],
+     "progress": 1.0,
+     "rms_mm": 3.512,
+     "max_mm": 11.2,
+     "speed_time_s": 14.64,
+     "junctions": 1187,
+     "recognised": 1187,
+     "named": 1187,
+     "false_junctions": 0,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "mixed": {
+     "runs": 200,
+     "completed": 200,
+     "completion": 1.0,
+     "completion_95": [
+      0.9812,
+      1.0
+     ],
+     "progress": 1.0,
+     "rms_mm": 4.086,
+     "max_mm": 12.69,
+     "speed_time_s": 15.91,
+     "junctions": 923,
+     "recognised": 923,
+     "named": 923,
+     "false_junctions": 0,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "course": {
+     "runs": 200,
+     "completed": 200,
+     "completion": 1.0,
+     "completion_95": [
+      0.9812,
+      1.0
+     ],
+     "progress": 1.0,
+     "rms_mm": 4.284,
+     "max_mm": 12.12,
+     "speed_time_s": 16.52,
+     "junctions": 772,
+     "recognised": 772,
+     "named": 772,
+     "false_junctions": 0,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "all": {
+     "runs": 1400,
+     "completed": 1400,
+     "completion": 1.0,
+     "completion_95": [
+      0.9973,
+      1.0
+     ],
+     "progress": 1.0,
+     "rms_mm": 3.922,
+     "max_mm": 15.47,
+     "speed_time_s": 15.22,
+     "junctions": 5266,
+     "recognised": 5266,
+     "named": 5266,
+     "false_junctions": 0,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    }
+   },
+   "gaps": {
+    "straight": {
+     "runs": 200,
+     "completed": 200,
+     "completion": 1.0,
+     "completion_95": [
+      0.9812,
+      1.0
+     ],
+     "progress": 1.0,
+     "rms_mm": 3.711,
+     "max_mm": 16.89,
+     "speed_time_s": 13.98,
+     "junctions": 0,
+     "recognised": 0,
+     "named": 0,
+     "false_junctions": 0,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "curves": {
+     "runs": 200,
+     "completed": 200,
+     "completion": 1.0,
+     "completion_95": [
+      0.9812,
+      1.0
+     ],
+     "progress": 1.0,
+     "rms_mm": 4.402,
+     "max_mm": 20.17,
+     "speed_time_s": 25.23,
+     "junctions": 0,
+     "recognised": 0,
+     "named": 0,
+     "false_junctions": 0,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "corners": {
+     "runs": 200,
+     "completed": 200,
+     "completion": 1.0,
+     "completion_95": [
+      0.9812,
+      1.0
+     ],
+     "progress": 1.0,
+     "rms_mm": 3.508,
+     "max_mm": 19.25,
+     "speed_time_s": 20.36,
+     "junctions": 1190,
+     "recognised": 1190,
+     "named": 1190,
+     "false_junctions": 0,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "crossings": {
+     "runs": 200,
+     "completed": 200,
+     "completion": 1.0,
+     "completion_95": [
+      0.9812,
+      1.0
+     ],
+     "progress": 1.0,
+     "rms_mm": 3.684,
+     "max_mm": 14.66,
+     "speed_time_s": 16.14,
+     "junctions": 1202,
+     "recognised": 1202,
+     "named": 1202,
+     "false_junctions": 0,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "junctions": {
+     "runs": 200,
+     "completed": 200,
+     "completion": 1.0,
+     "completion_95": [
+      0.9812,
+      1.0
+     ],
+     "progress": 1.0,
+     "rms_mm": 3.564,
+     "max_mm": 14.39,
+     "speed_time_s": 18.85,
+     "junctions": 1189,
+     "recognised": 1189,
+     "named": 1189,
+     "false_junctions": 0,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "mixed": {
+     "runs": 200,
+     "completed": 200,
+     "completion": 1.0,
+     "completion_95": [
+      0.9812,
+      1.0
+     ],
+     "progress": 1.0,
+     "rms_mm": 3.965,
+     "max_mm": 14.96,
+     "speed_time_s": 20.29,
+     "junctions": 925,
+     "recognised": 925,
+     "named": 925,
+     "false_junctions": 0,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "course": {
+     "runs": 200,
+     "completed": 199,
+     "completion": 0.995,
+     "completion_95": [
+      0.9722,
+      0.9991
+     ],
+     "progress": 0.9986,
+     "rms_mm": 4.06,
+     "max_mm": 16.61,
+     "speed_time_s": 20.82,
+     "junctions": 769,
+     "recognised": 768,
+     "named": 768,
+     "false_junctions": 0,
+     "searches": 1,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "all": {
+     "runs": 1400,
+     "completed": 1399,
+     "completion": 0.9993,
+     "completion_95": [
+      0.996,
+      0.9999
+     ],
+     "progress": 0.9998,
+     "rms_mm": 3.853,
+     "max_mm": 20.17,
+     "speed_time_s": 19.38,
+     "junctions": 5275,
+     "recognised": 5274,
+     "named": 5274,
+     "false_junctions": 0,
+     "searches": 1,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    }
+   },
+   "noise": {
+    "straight": {
+     "runs": 200,
+     "completed": 200,
+     "completion": 1.0,
+     "completion_95": [
+      0.9812,
+      1.0
+     ],
+     "progress": 1.0,
+     "rms_mm": 3.439,
+     "max_mm": 12.42,
+     "speed_time_s": 10.53,
+     "junctions": 0,
+     "recognised": 0,
+     "named": 0,
+     "false_junctions": 0,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "curves": {
+     "runs": 200,
+     "completed": 200,
+     "completion": 1.0,
+     "completion_95": [
+      0.9812,
+      1.0
+     ],
+     "progress": 1.0,
+     "rms_mm": 4.474,
+     "max_mm": 13.41,
+     "speed_time_s": 21.09,
+     "junctions": 0,
+     "recognised": 0,
+     "named": 0,
+     "false_junctions": 0,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "corners": {
+     "runs": 200,
+     "completed": 200,
+     "completion": 1.0,
+     "completion_95": [
+      0.9812,
+      1.0
+     ],
+     "progress": 1.0,
+     "rms_mm": 3.256,
+     "max_mm": 11.09,
+     "speed_time_s": 16.02,
+     "junctions": 1182,
+     "recognised": 1182,
+     "named": 1182,
+     "false_junctions": 0,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "crossings": {
+     "runs": 200,
+     "completed": 200,
+     "completion": 1.0,
+     "completion_95": [
+      0.9812,
+      1.0
+     ],
+     "progress": 1.0,
+     "rms_mm": 3.288,
+     "max_mm": 11.53,
+     "speed_time_s": 11.9,
+     "junctions": 1202,
+     "recognised": 1202,
+     "named": 1202,
+     "false_junctions": 0,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "junctions": {
+     "runs": 200,
+     "completed": 199,
+     "completion": 0.995,
+     "completion_95": [
+      0.9722,
+      0.9991
+     ],
+     "progress": 0.9973,
+     "rms_mm": 3.295,
+     "max_mm": 11.91,
+     "speed_time_s": 14.67,
+     "junctions": 1184,
+     "recognised": 1183,
+     "named": 1183,
+     "false_junctions": 0,
+     "searches": 1,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "mixed": {
+     "runs": 200,
+     "completed": 200,
+     "completion": 1.0,
+     "completion_95": [
+      0.9812,
+      1.0
+     ],
+     "progress": 1.0,
+     "rms_mm": 3.934,
+     "max_mm": 13.96,
+     "speed_time_s": 15.94,
+     "junctions": 923,
+     "recognised": 923,
+     "named": 923,
+     "false_junctions": 0,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "course": {
+     "runs": 200,
+     "completed": 200,
+     "completion": 1.0,
+     "completion_95": [
+      0.9812,
+      1.0
+     ],
+     "progress": 1.0,
+     "rms_mm": 4.125,
+     "max_mm": 13.52,
+     "speed_time_s": 16.54,
+     "junctions": 772,
+     "recognised": 772,
+     "named": 772,
+     "false_junctions": 0,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "all": {
+     "runs": 1400,
+     "completed": 1399,
+     "completion": 0.9993,
+     "completion_95": [
+      0.996,
+      0.9999
+     ],
+     "progress": 0.9996,
+     "rms_mm": 3.715,
+     "max_mm": 13.96,
+     "speed_time_s": 15.24,
+     "junctions": 5263,
+     "recognised": 5262,
+     "named": 5262,
+     "false_junctions": 0,
+     "searches": 1,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    }
+   },
+   "drift": {
+    "straight": {
+     "runs": 200,
+     "completed": 200,
+     "completion": 1.0,
+     "completion_95": [
+      0.9812,
+      1.0
+     ],
+     "progress": 1.0,
+     "rms_mm": 3.762,
+     "max_mm": 12.72,
+     "speed_time_s": 10.52,
+     "junctions": 0,
+     "recognised": 0,
+     "named": 0,
+     "false_junctions": 0,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "curves": {
+     "runs": 200,
+     "completed": 200,
+     "completion": 1.0,
+     "completion_95": [
+      0.9812,
+      1.0
+     ],
+     "progress": 1.0,
+     "rms_mm": 4.592,
+     "max_mm": 14.06,
+     "speed_time_s": 21.08,
+     "junctions": 0,
+     "recognised": 0,
+     "named": 0,
+     "false_junctions": 0,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "corners": {
+     "runs": 200,
+     "completed": 200,
+     "completion": 1.0,
+     "completion_95": [
+      0.9812,
+      1.0
+     ],
+     "progress": 1.0,
+     "rms_mm": 3.467,
+     "max_mm": 12.3,
+     "speed_time_s": 15.96,
+     "junctions": 1182,
+     "recognised": 1181,
+     "named": 1181,
+     "false_junctions": 0,
+     "searches": 1,
+     "found_again": 1,
+     "search_ms_max": 645,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "crossings": {
+     "runs": 200,
+     "completed": 200,
+     "completion": 1.0,
+     "completion_95": [
+      0.9812,
+      1.0
+     ],
+     "progress": 1.0,
+     "rms_mm": 3.667,
+     "max_mm": 11.98,
+     "speed_time_s": 11.89,
+     "junctions": 1202,
+     "recognised": 1202,
+     "named": 1202,
+     "false_junctions": 0,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "junctions": {
+     "runs": 200,
+     "completed": 200,
+     "completion": 1.0,
+     "completion_95": [
+      0.9812,
+      1.0
+     ],
+     "progress": 1.0,
+     "rms_mm": 3.596,
+     "max_mm": 11.41,
+     "speed_time_s": 14.63,
+     "junctions": 1187,
+     "recognised": 1187,
+     "named": 1187,
+     "false_junctions": 0,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "mixed": {
+     "runs": 200,
+     "completed": 200,
+     "completion": 1.0,
+     "completion_95": [
+      0.9812,
+      1.0
+     ],
+     "progress": 1.0,
+     "rms_mm": 4.115,
+     "max_mm": 13.4,
+     "speed_time_s": 15.9,
+     "junctions": 923,
+     "recognised": 922,
+     "named": 922,
+     "false_junctions": 0,
+     "searches": 1,
+     "found_again": 1,
+     "search_ms_max": 710,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "course": {
+     "runs": 200,
+     "completed": 200,
+     "completion": 1.0,
+     "completion_95": [
+      0.9812,
+      1.0
+     ],
+     "progress": 1.0,
+     "rms_mm": 4.272,
+     "max_mm": 12.84,
+     "speed_time_s": 16.51,
+     "junctions": 772,
+     "recognised": 772,
+     "named": 772,
+     "false_junctions": 0,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "all": {
+     "runs": 1400,
+     "completed": 1400,
+     "completion": 1.0,
+     "completion_95": [
+      0.9973,
+      1.0
+     ],
+     "progress": 1.0,
+     "rms_mm": 3.943,
+     "max_mm": 14.06,
+     "speed_time_s": 15.21,
+     "junctions": 5266,
+     "recognised": 5264,
+     "named": 5264,
+     "false_junctions": 0,
+     "searches": 2,
+     "found_again": 2,
+     "search_ms_max": 710,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    }
+   },
+   "dirt": {
+    "straight": {
+     "runs": 200,
+     "completed": 200,
+     "completion": 1.0,
+     "completion_95": [
+      0.9812,
+      1.0
+     ],
+     "progress": 1.0,
+     "rms_mm": 3.714,
+     "max_mm": 11.7,
+     "speed_time_s": 10.5,
+     "junctions": 0,
+     "recognised": 0,
+     "named": 0,
+     "false_junctions": 0,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "curves": {
+     "runs": 200,
+     "completed": 200,
+     "completion": 1.0,
+     "completion_95": [
+      0.9812,
+      1.0
+     ],
+     "progress": 1.0,
+     "rms_mm": 4.546,
+     "max_mm": 14.5,
+     "speed_time_s": 21.07,
+     "junctions": 0,
+     "recognised": 0,
+     "named": 0,
+     "false_junctions": 0,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "corners": {
+     "runs": 200,
+     "completed": 200,
+     "completion": 1.0,
+     "completion_95": [
+      0.9812,
+      1.0
+     ],
+     "progress": 1.0,
+     "rms_mm": 3.438,
+     "max_mm": 10.6,
+     "speed_time_s": 15.98,
+     "junctions": 1182,
+     "recognised": 1182,
+     "named": 1182,
+     "false_junctions": 0,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "crossings": {
+     "runs": 200,
+     "completed": 200,
+     "completion": 1.0,
+     "completion_95": [
+      0.9812,
+      1.0
+     ],
+     "progress": 1.0,
+     "rms_mm": 3.614,
+     "max_mm": 11.74,
+     "speed_time_s": 11.88,
+     "junctions": 1202,
+     "recognised": 1202,
+     "named": 1202,
+     "false_junctions": 0,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "junctions": {
+     "runs": 200,
+     "completed": 200,
+     "completion": 1.0,
+     "completion_95": [
+      0.9812,
+      1.0
+     ],
+     "progress": 1.0,
+     "rms_mm": 3.482,
+     "max_mm": 10.14,
+     "speed_time_s": 14.63,
+     "junctions": 1187,
+     "recognised": 1187,
+     "named": 1187,
+     "false_junctions": 0,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "mixed": {
+     "runs": 200,
+     "completed": 200,
+     "completion": 1.0,
+     "completion_95": [
+      0.9812,
+      1.0
+     ],
+     "progress": 1.0,
+     "rms_mm": 4.061,
+     "max_mm": 12.5,
+     "speed_time_s": 15.9,
+     "junctions": 923,
+     "recognised": 923,
+     "named": 923,
+     "false_junctions": 0,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "course": {
+     "runs": 200,
+     "completed": 200,
+     "completion": 1.0,
+     "completion_95": [
+      0.9812,
+      1.0
+     ],
+     "progress": 1.0,
+     "rms_mm": 4.262,
+     "max_mm": 12.12,
+     "speed_time_s": 16.51,
+     "junctions": 772,
+     "recognised": 772,
+     "named": 772,
+     "false_junctions": 0,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "all": {
+     "runs": 1400,
+     "completed": 1400,
+     "completion": 1.0,
+     "completion_95": [
+      0.9973,
+      1.0
+     ],
+     "progress": 1.0,
+     "rms_mm": 3.893,
+     "max_mm": 14.5,
+     "speed_time_s": 15.21,
+     "junctions": 5266,
+     "recognised": 5266,
+     "named": 5266,
+     "false_junctions": 0,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    }
+   },
+   "stuck_on": {
+    "straight": {
+     "runs": 200,
+     "completed": 123,
+     "completion": 0.615,
+     "completion_95": [
+      0.546,
+      0.6797
+     ],
+     "progress": 0.709,
+     "rms_mm": 3.96,
+     "max_mm": 21.64,
+     "speed_time_s": 13.32,
+     "junctions": 0,
+     "recognised": 0,
+     "named": 0,
+     "false_junctions": 9,
+     "searches": 77,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "curves": {
+     "runs": 200,
+     "completed": 122,
+     "completion": 0.61,
+     "completion_95": [
+      0.5409,
+      0.6749
+     ],
+     "progress": 0.6591,
+     "rms_mm": 4.638,
+     "max_mm": 46.62,
+     "speed_time_s": 27.72,
+     "junctions": 0,
+     "recognised": 0,
+     "named": 0,
+     "false_junctions": 24,
+     "searches": 79,
+     "found_again": 2,
+     "search_ms_max": 260,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "corners": {
+     "runs": 200,
+     "completed": 73,
+     "completion": 0.365,
+     "completion_95": [
+      0.3014,
+      0.4337
+     ],
+     "progress": 0.4915,
+     "rms_mm": 3.88,
+     "max_mm": 29.44,
+     "speed_time_s": 20.78,
+     "junctions": 605,
+     "recognised": 415,
+     "named": 365,
+     "false_junctions": 14,
+     "searches": 306,
+     "found_again": 222,
+     "search_ms_max": 1815,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "crossings": {
+     "runs": 200,
+     "completed": 123,
+     "completion": 0.615,
+     "completion_95": [
+      0.546,
+      0.6797
+     ],
+     "progress": 0.6996,
+     "rms_mm": 3.954,
+     "max_mm": 11.43,
+     "speed_time_s": 15.2,
+     "junctions": 843,
+     "recognised": 842,
+     "named": 457,
+     "false_junctions": 2,
+     "searches": 85,
+     "found_again": 8,
+     "search_ms_max": 520,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "junctions": {
+     "runs": 200,
+     "completed": 7,
+     "completion": 0.035,
+     "completion_95": [
+      0.0171,
+      0.0705
+     ],
+     "progress": 0.3136,
+     "rms_mm": 3.847,
+     "max_mm": 10.62,
+     "speed_time_s": 17.02,
+     "junctions": 445,
+     "recognised": 400,
+     "named": 301,
+     "false_junctions": 69,
+     "searches": 228,
+     "found_again": 77,
+     "search_ms_max": 1515,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "mixed": {
+     "runs": 200,
+     "completed": 50,
+     "completion": 0.25,
+     "completion_95": [
+      0.1951,
+      0.3143
+     ],
+     "progress": 0.4916,
+     "rms_mm": 4.302,
+     "max_mm": 24.34,
+     "speed_time_s": 21.74,
+     "junctions": 503,
+     "recognised": 429,
+     "named": 278,
+     "false_junctions": 36,
+     "searches": 201,
+     "found_again": 93,
+     "search_ms_max": 1790,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "course": {
+     "runs": 200,
+     "completed": 54,
+     "completion": 0.27,
+     "completion_95": [
+      0.2132,
+      0.3354
+     ],
+     "progress": 0.4836,
+     "rms_mm": 4.345,
+     "max_mm": 26.62,
+     "speed_time_s": 22.93,
+     "junctions": 409,
+     "recognised": 378,
+     "named": 277,
+     "false_junctions": 43,
+     "searches": 155,
+     "found_again": 47,
+     "search_ms_max": 1570,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "all": {
+     "runs": 1400,
+     "completed": 552,
+     "completion": 0.3943,
+     "completion_95": [
+      0.369,
+      0.4201
+     ],
+     "progress": 0.5497,
+     "rms_mm": 4.175,
+     "max_mm": 46.62,
+     "speed_time_s": 19.66,
+     "junctions": 2805,
+     "recognised": 2464,
+     "named": 1678,
+     "false_junctions": 197,
+     "searches": 1131,
+     "found_again": 449,
+     "search_ms_max": 1815,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    }
+   },
+   "stuck_off": {
+    "straight": {
+     "runs": 200,
+     "completed": 180,
+     "completion": 0.9,
+     "completion_95": [
+      0.8506,
+      0.9343
+     ],
+     "progress": 0.9376,
+     "rms_mm": 7.327,
+     "max_mm": 68.49,
+     "speed_time_s": 12.56,
+     "junctions": 0,
+     "recognised": 0,
+     "named": 0,
+     "false_junctions": 0,
+     "searches": 359,
+     "found_again": 338,
+     "search_ms_max": 1595,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "curves": {
+     "runs": 200,
+     "completed": 189,
+     "completion": 0.945,
+     "completion_95": [
+      0.9042,
+      0.969
+     ],
+     "progress": 0.9552,
+     "rms_mm": 5.909,
+     "max_mm": 68.57,
+     "speed_time_s": 26.08,
+     "junctions": 0,
+     "recognised": 0,
+     "named": 0,
+     "false_junctions": 0,
+     "searches": 308,
+     "found_again": 297,
+     "search_ms_max": 1595,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "corners": {
+     "runs": 200,
+     "completed": 126,
+     "completion": 0.63,
+     "completion_95": [
+      0.5612,
+      0.6939
+     ],
+     "progress": 0.8167,
+     "rms_mm": 4.206,
+     "max_mm": 67.28,
+     "speed_time_s": 17.37,
+     "junctions": 1006,
+     "recognised": 523,
+     "named": 470,
+     "false_junctions": 12,
+     "searches": 955,
+     "found_again": 882,
+     "search_ms_max": 2020,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "crossings": {
+     "runs": 200,
+     "completed": 170,
+     "completion": 0.85,
+     "completion_95": [
+      0.7939,
+      0.8929
+     ],
+     "progress": 0.9209,
+     "rms_mm": 5.568,
+     "max_mm": 66.65,
+     "speed_time_s": 13.69,
+     "junctions": 1123,
+     "recognised": 939,
+     "named": 234,
+     "false_junctions": 0,
+     "searches": 332,
+     "found_again": 301,
+     "search_ms_max": 1595,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "junctions": {
+     "runs": 200,
+     "completed": 14,
+     "completion": 0.07,
+     "completion_95": [
+      0.0422,
+      0.1141
+     ],
+     "progress": 0.4588,
+     "rms_mm": 4.217,
+     "max_mm": 20.65,
+     "speed_time_s": 15.72,
+     "junctions": 662,
+     "recognised": 466,
+     "named": 305,
+     "false_junctions": 0,
+     "searches": 463,
+     "found_again": 309,
+     "search_ms_max": 1595,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "mixed": {
+     "runs": 200,
+     "completed": 99,
+     "completion": 0.495,
+     "completion_95": [
+      0.4265,
+      0.5637
+     ],
+     "progress": 0.758,
+     "rms_mm": 5.344,
+     "max_mm": 67.13,
+     "speed_time_s": 18.27,
+     "junctions": 738,
+     "recognised": 497,
+     "named": 270,
+     "false_junctions": 0,
+     "searches": 594,
+     "found_again": 511,
+     "search_ms_max": 2035,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "course": {
+     "runs": 200,
+     "completed": 88,
+     "completion": 0.44,
+     "completion_95": [
+      0.373,
+      0.5093
+     ],
+     "progress": 0.7107,
+     "rms_mm": 7.007,
+     "max_mm": 68.07,
+     "speed_time_s": 19.81,
+     "junctions": 609,
+     "recognised": 448,
+     "named": 249,
+     "false_junctions": 0,
+     "searches": 373,
+     "found_again": 295,
+     "search_ms_max": 1595,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "all": {
+     "runs": 1400,
+     "completed": 866,
+     "completion": 0.6186,
+     "completion_95": [
+      0.5928,
+      0.6437
+     ],
+     "progress": 0.794,
+     "rms_mm": 5.998,
+     "max_mm": 68.57,
+     "speed_time_s": 17.87,
+     "junctions": 4138,
+     "recognised": 2873,
+     "named": 1528,
+     "false_junctions": 12,
+     "searches": 3384,
+     "found_again": 2933,
+     "search_ms_max": 2035,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    }
+   },
+   "dropouts": {
+    "straight": {
+     "runs": 200,
+     "completed": 200,
+     "completion": 1.0,
+     "completion_95": [
+      0.9812,
+      1.0
+     ],
+     "progress": 1.0,
+     "rms_mm": 3.727,
+     "max_mm": 16.68,
+     "speed_time_s": 11.23,
+     "junctions": 0,
+     "recognised": 0,
+     "named": 0,
+     "false_junctions": 0,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "curves": {
+     "runs": 200,
+     "completed": 200,
+     "completion": 1.0,
+     "completion_95": [
+      0.9812,
+      1.0
+     ],
+     "progress": 1.0,
+     "rms_mm": 4.595,
+     "max_mm": 15.13,
+     "speed_time_s": 22.6,
+     "junctions": 0,
+     "recognised": 0,
+     "named": 0,
+     "false_junctions": 0,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "corners": {
+     "runs": 200,
+     "completed": 200,
+     "completion": 1.0,
+     "completion_95": [
+      0.9812,
+      1.0
+     ],
+     "progress": 1.0,
+     "rms_mm": 3.49,
+     "max_mm": 12.03,
+     "speed_time_s": 16.85,
+     "junctions": 1182,
+     "recognised": 1171,
+     "named": 1166,
+     "false_junctions": 0,
+     "searches": 16,
+     "found_again": 16,
+     "search_ms_max": 2000,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "crossings": {
+     "runs": 200,
+     "completed": 200,
+     "completion": 1.0,
+     "completion_95": [
+      0.9812,
+      1.0
+     ],
+     "progress": 1.0,
+     "rms_mm": 3.629,
+     "max_mm": 12.9,
+     "speed_time_s": 12.7,
+     "junctions": 1202,
+     "recognised": 1196,
+     "named": 1196,
+     "false_junctions": 0,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "junctions": {
+     "runs": 200,
+     "completed": 194,
+     "completion": 0.97,
+     "completion_95": [
+      0.9361,
+      0.9862
+     ],
+     "progress": 0.9861,
+     "rms_mm": 3.562,
+     "max_mm": 13.53,
+     "speed_time_s": 15.47,
+     "junctions": 1174,
+     "recognised": 1168,
+     "named": 1167,
+     "false_junctions": 0,
+     "searches": 6,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "mixed": {
+     "runs": 200,
+     "completed": 200,
+     "completion": 1.0,
+     "completion_95": [
+      0.9812,
+      1.0
+     ],
+     "progress": 1.0,
+     "rms_mm": 4.122,
+     "max_mm": 13.26,
+     "speed_time_s": 16.92,
+     "junctions": 923,
+     "recognised": 918,
+     "named": 917,
+     "false_junctions": 0,
+     "searches": 3,
+     "found_again": 3,
+     "search_ms_max": 1970,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "course": {
+     "runs": 200,
+     "completed": 196,
+     "completion": 0.98,
+     "completion_95": [
+      0.9497,
+      0.9922
+     ],
+     "progress": 0.9898,
+     "rms_mm": 4.303,
+     "max_mm": 15.57,
+     "speed_time_s": 17.61,
+     "junctions": 766,
+     "recognised": 761,
+     "named": 761,
+     "false_junctions": 0,
+     "searches": 4,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "all": {
+     "runs": 1400,
+     "completed": 1390,
+     "completion": 0.9929,
+     "completion_95": [
+      0.9869,
+      0.9961
+     ],
+     "progress": 0.9966,
+     "rms_mm": 3.938,
+     "max_mm": 16.68,
+     "speed_time_s": 16.19,
+     "junctions": 5247,
+     "recognised": 5214,
+     "named": 5207,
+     "false_junctions": 0,
+     "searches": 29,
+     "found_again": 19,
+     "search_ms_max": 2000,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    }
+   },
+   "jitter": {
+    "straight": {
+     "runs": 200,
+     "completed": 200,
+     "completion": 1.0,
+     "completion_95": [
+      0.9812,
+      1.0
+     ],
+     "progress": 1.0,
+     "rms_mm": 3.711,
+     "max_mm": 11.96,
+     "speed_time_s": 10.52,
+     "junctions": 0,
+     "recognised": 0,
+     "named": 0,
+     "false_junctions": 0,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "curves": {
+     "runs": 200,
+     "completed": 200,
+     "completion": 1.0,
+     "completion_95": [
+      0.9812,
+      1.0
+     ],
+     "progress": 1.0,
+     "rms_mm": 4.552,
+     "max_mm": 13.65,
+     "speed_time_s": 21.08,
+     "junctions": 0,
+     "recognised": 0,
+     "named": 0,
+     "false_junctions": 0,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "corners": {
+     "runs": 200,
+     "completed": 200,
+     "completion": 1.0,
+     "completion_95": [
+      0.9812,
+      1.0
+     ],
+     "progress": 1.0,
+     "rms_mm": 3.411,
+     "max_mm": 11.14,
+     "speed_time_s": 16.04,
+     "junctions": 1182,
+     "recognised": 1182,
+     "named": 1182,
+     "false_junctions": 0,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "crossings": {
+     "runs": 200,
+     "completed": 200,
+     "completion": 1.0,
+     "completion_95": [
+      0.9812,
+      1.0
+     ],
+     "progress": 1.0,
+     "rms_mm": 3.645,
+     "max_mm": 11.97,
+     "speed_time_s": 11.89,
+     "junctions": 1202,
+     "recognised": 1202,
+     "named": 1202,
+     "false_junctions": 0,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "junctions": {
+     "runs": 200,
+     "completed": 200,
+     "completion": 1.0,
+     "completion_95": [
+      0.9812,
+      1.0
+     ],
+     "progress": 1.0,
+     "rms_mm": 3.52,
+     "max_mm": 11.17,
+     "speed_time_s": 14.68,
+     "junctions": 1187,
+     "recognised": 1187,
+     "named": 1187,
+     "false_junctions": 0,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "mixed": {
+     "runs": 200,
+     "completed": 200,
+     "completion": 1.0,
+     "completion_95": [
+      0.9812,
+      1.0
+     ],
+     "progress": 1.0,
+     "rms_mm": 4.078,
+     "max_mm": 12.68,
+     "speed_time_s": 15.94,
+     "junctions": 923,
+     "recognised": 923,
+     "named": 923,
+     "false_junctions": 0,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "course": {
+     "runs": 200,
+     "completed": 199,
+     "completion": 0.995,
+     "completion_95": [
+      0.9722,
+      0.9991
+     ],
+     "progress": 0.9971,
+     "rms_mm": 4.25,
+     "max_mm": 13.06,
+     "speed_time_s": 16.53,
+     "junctions": 771,
+     "recognised": 770,
+     "named": 770,
+     "false_junctions": 0,
+     "searches": 1,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "all": {
+     "runs": 1400,
+     "completed": 1399,
+     "completion": 0.9993,
+     "completion_95": [
+      0.996,
+      0.9999
+     ],
+     "progress": 0.9996,
+     "rms_mm": 3.9,
+     "max_mm": 13.65,
+     "speed_time_s": 15.24,
+     "junctions": 5265,
+     "recognised": 5264,
+     "named": 5264,
+     "false_junctions": 0,
+     "searches": 1,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    }
+   },
+   "push": {
+    "straight": {
+     "runs": 200,
+     "completed": 200,
+     "completion": 1.0,
+     "completion_95": [
+      0.9812,
+      1.0
+     ],
+     "progress": 1.0,
+     "rms_mm": 3.546,
+     "max_mm": 11.2,
+     "speed_time_s": 11.33,
+     "junctions": 0,
+     "recognised": 0,
+     "named": 0,
+     "false_junctions": 0,
+     "searches": 95,
+     "found_again": 95,
+     "search_ms_max": 2030,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "curves": {
+     "runs": 200,
+     "completed": 200,
+     "completion": 1.0,
+     "completion_95": [
+      0.9812,
+      1.0
+     ],
+     "progress": 1.0,
+     "rms_mm": 4.456,
+     "max_mm": 11.91,
+     "speed_time_s": 21.86,
+     "junctions": 0,
+     "recognised": 0,
+     "named": 0,
+     "false_junctions": 0,
+     "searches": 100,
+     "found_again": 100,
+     "search_ms_max": 2055,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "corners": {
+     "runs": 200,
+     "completed": 200,
+     "completion": 1.0,
+     "completion_95": [
+      0.9812,
+      1.0
+     ],
+     "progress": 1.0,
+     "rms_mm": 3.289,
+     "max_mm": 6.41,
+     "speed_time_s": 16.84,
+     "junctions": 1182,
+     "recognised": 1182,
+     "named": 1182,
+     "false_junctions": 0,
+     "searches": 91,
+     "found_again": 91,
+     "search_ms_max": 2055,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "crossings": {
+     "runs": 200,
+     "completed": 198,
+     "completion": 0.99,
+     "completion_95": [
+      0.9643,
+      0.9973
+     ],
+     "progress": 0.9937,
+     "rms_mm": 3.443,
+     "max_mm": 7.67,
+     "speed_time_s": 12.69,
+     "junctions": 1194,
+     "recognised": 1194,
+     "named": 1194,
+     "false_junctions": 2,
+     "searches": 104,
+     "found_again": 102,
+     "search_ms_max": 2055,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "junctions": {
+     "runs": 200,
+     "completed": 200,
+     "completion": 1.0,
+     "completion_95": [
+      0.9812,
+      1.0
+     ],
+     "progress": 1.0,
+     "rms_mm": 3.421,
+     "max_mm": 6.34,
+     "speed_time_s": 15.49,
+     "junctions": 1187,
+     "recognised": 1187,
+     "named": 1187,
+     "false_junctions": 0,
+     "searches": 98,
+     "found_again": 98,
+     "search_ms_max": 2040,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "mixed": {
+     "runs": 200,
+     "completed": 198,
+     "completion": 0.99,
+     "completion_95": [
+      0.9643,
+      0.9973
+     ],
+     "progress": 0.996,
+     "rms_mm": 3.713,
+     "max_mm": 12.5,
+     "speed_time_s": 16.79,
+     "junctions": 921,
+     "recognised": 920,
+     "named": 920,
+     "false_junctions": 0,
+     "searches": 102,
+     "found_again": 100,
+     "search_ms_max": 2060,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "course": {
+     "runs": 200,
+     "completed": 200,
+     "completion": 1.0,
+     "completion_95": [
+      0.9812,
+      1.0
+     ],
+     "progress": 1.0,
+     "rms_mm": 3.707,
+     "max_mm": 11.85,
+     "speed_time_s": 17.4,
+     "junctions": 772,
+     "recognised": 772,
+     "named": 772,
+     "false_junctions": 0,
+     "searches": 96,
+     "found_again": 96,
+     "search_ms_max": 2075,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "all": {
+     "runs": 1400,
+     "completed": 1396,
+     "completion": 0.9971,
+     "completion_95": [
+      0.9927,
+      0.9989
+     ],
+     "progress": 0.9985,
+     "rms_mm": 3.671,
+     "max_mm": 12.5,
+     "speed_time_s": 16.06,
+     "junctions": 5256,
+     "recognised": 5255,
+     "named": 5255,
+     "false_junctions": 2,
+     "searches": 686,
+     "found_again": 682,
+     "search_ms_max": 2075,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    }
+   }
+  },
+  "left": {
+   "none": {
+    "straight": {
+     "runs": 200,
+     "completed": 200,
+     "completion": 1.0,
+     "completion_95": [
+      0.9812,
+      1.0
+     ],
+     "progress": 1.0,
+     "rms_mm": 3.837,
+     "max_mm": 6.92,
+     "speed_time_s": 7.34,
+     "junctions": 0,
+     "recognised": 0,
+     "named": 0,
+     "false_junctions": 0,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "curves": {
+     "runs": 200,
+     "completed": 106,
+     "completion": 0.53,
+     "completion_95": [
+      0.4609,
+      0.598
+     ],
+     "progress": 0.7178,
+     "rms_mm": 110.167,
+     "max_mm": 1000.0,
+     "speed_time_s": 16.91,
+     "junctions": 0,
+     "recognised": 0,
+     "named": 0,
+     "false_junctions": 33,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 16
+    },
+    "corners": {
+     "runs": 200,
+     "completed": 0,
+     "completion": 0.0,
+     "completion_95": [
+      0.0,
+      0.0188
+     ],
+     "progress": 0.1832,
+     "rms_mm": null,
+     "max_mm": null,
+     "speed_time_s": null,
+     "junctions": 293,
+     "recognised": 132,
+     "named": 0,
+     "false_junctions": 48,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 110
+    },
+    "crossings": {
+     "runs": 200,
+     "completed": 0,
+     "completion": 0.0,
+     "completion_95": [
+      0.0,
+      0.0188
+     ],
+     "progress": 0.2843,
+     "rms_mm": null,
+     "max_mm": null,
+     "speed_time_s": null,
+     "junctions": 410,
+     "recognised": 406,
+     "named": 331,
+     "false_junctions": 51,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 206
+    },
+    "junctions": {
+     "runs": 200,
+     "completed": 1,
+     "completion": 0.005,
+     "completion_95": [
+      0.0009,
+      0.0278
+     ],
+     "progress": 0.2022,
+     "rms_mm": 3.921,
+     "max_mm": 6.16,
+     "speed_time_s": 8.98,
+     "junctions": 317,
+     "recognised": 243,
+     "named": 143,
+     "false_junctions": 47,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 130
+    },
+    "mixed": {
+     "runs": 200,
+     "completed": 8,
+     "completion": 0.04,
+     "completion_95": [
+      0.0204,
+      0.0769
+     ],
+     "progress": 0.3169,
+     "rms_mm": 5.114,
+     "max_mm": 15.33,
+     "speed_time_s": 12.71,
+     "junctions": 351,
+     "recognised": 262,
+     "named": 160,
+     "false_junctions": 49,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 135
+    },
+    "course": {
+     "runs": 200,
+     "completed": 86,
+     "completion": 0.43,
+     "completion_95": [
+      0.3633,
+      0.4993
+     ],
+     "progress": 0.6699,
+     "rms_mm": 5.238,
+     "max_mm": 25.28,
+     "speed_time_s": 12.43,
+     "junctions": 567,
+     "recognised": 551,
+     "named": 492,
+     "false_junctions": 57,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 284
+    },
+    "all": {
+     "runs": 1400,
+     "completed": 401,
+     "completion": 0.2864,
+     "completion_95": [
+      0.2634,
+      0.3107
+     ],
+     "progress": 0.482,
+     "rms_mm": 56.763,
+     "max_mm": 1000.0,
+     "speed_time_s": 11.07,
+     "junctions": 1938,
+     "recognised": 1594,
+     "named": 1126,
+     "false_junctions": 285,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 881
+    }
+   },
+   "gaps": {
+    "straight": {
+     "runs": 200,
+     "completed": 200,
+     "completion": 1.0,
+     "completion_95": [
+      0.9812,
+      1.0
+     ],
+     "progress": 1.0,
+     "rms_mm": 3.818,
+     "max_mm": 8.45,
+     "speed_time_s": 9.82,
+     "junctions": 0,
+     "recognised": 0,
+     "named": 0,
+     "false_junctions": 0,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "curves": {
+     "runs": 200,
+     "completed": 87,
+     "completion": 0.435,
+     "completion_95": [
+      0.3682,
+      0.5043
+     ],
+     "progress": 0.6972,
+     "rms_mm": 5.286,
+     "max_mm": 36.77,
+     "speed_time_s": 18.83,
+     "junctions": 0,
+     "recognised": 0,
+     "named": 0,
+     "false_junctions": 41,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 19
+    },
+    "corners": {
+     "runs": 200,
+     "completed": 0,
+     "completion": 0.0,
+     "completion_95": [
+      0.0,
+      0.0188
+     ],
+     "progress": 0.1542,
+     "rms_mm": null,
+     "max_mm": null,
+     "speed_time_s": null,
+     "junctions": 296,
+     "recognised": 145,
+     "named": 0,
+     "false_junctions": 58,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 122
+    },
+    "crossings": {
+     "runs": 200,
+     "completed": 0,
+     "completion": 0.0,
+     "completion_95": [
+      0.0,
+      0.0188
+     ],
+     "progress": 0.2667,
+     "rms_mm": null,
+     "max_mm": null,
+     "speed_time_s": null,
+     "junctions": 417,
+     "recognised": 412,
+     "named": 338,
+     "false_junctions": 92,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 221
+    },
+    "junctions": {
+     "runs": 200,
+     "completed": 2,
+     "completion": 0.01,
+     "completion_95": [
+      0.0027,
+      0.0357
+     ],
+     "progress": 0.1756,
+     "rms_mm": 4.109,
+     "max_mm": 10.46,
+     "speed_time_s": 27.22,
+     "junctions": 319,
+     "recognised": 235,
+     "named": 140,
+     "false_junctions": 75,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 131
+    },
+    "mixed": {
+     "runs": 200,
+     "completed": 3,
+     "completion": 0.015,
+     "completion_95": [
+      0.0051,
+      0.0432
+     ],
+     "progress": 0.2624,
+     "rms_mm": 4.853,
+     "max_mm": 17.97,
+     "speed_time_s": 14.17,
+     "junctions": 318,
+     "recognised": 228,
+     "named": 133,
+     "false_junctions": 88,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 137
+    },
+    "course": {
+     "runs": 200,
+     "completed": 86,
+     "completion": 0.43,
+     "completion_95": [
+      0.3633,
+      0.4993
+     ],
+     "progress": 0.6716,
+     "rms_mm": 89.019,
+     "max_mm": 1000.0,
+     "speed_time_s": 15.73,
+     "junctions": 586,
+     "recognised": 571,
+     "named": 522,
+     "false_junctions": 77,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 298
+    },
+    "all": {
+     "runs": 1400,
+     "completed": 378,
+     "completion": 0.27,
+     "completion_95": [
+      0.2474,
+      0.2939
+     ],
+     "progress": 0.4611,
+     "rms_mm": 42.63,
+     "max_mm": 1000.0,
+     "speed_time_s": 13.37,
+     "junctions": 1936,
+     "recognised": 1591,
+     "named": 1133,
+     "false_junctions": 431,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 928
+    }
+   },
+   "noise": {
+    "straight": {
+     "runs": 200,
+     "completed": 4,
+     "completion": 0.02,
+     "completion_95": [
+      0.0078,
+      0.0503
+     ],
+     "progress": 0.2835,
+     "rms_mm": 3.902,
+     "max_mm": 12.74,
+     "speed_time_s": 8.11,
+     "junctions": 0,
+     "recognised": 0,
+     "named": 0,
+     "false_junctions": 248,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 199
+    },
+    "curves": {
+     "runs": 200,
+     "completed": 0,
+     "completion": 0.0,
+     "completion_95": [
+      0.0,
+      0.0188
+     ],
+     "progress": 0.1343,
+     "rms_mm": null,
+     "max_mm": null,
+     "speed_time_s": null,
+     "junctions": 0,
+     "recognised": 0,
+     "named": 0,
+     "false_junctions": 375,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 222
+    },
+    "corners": {
+     "runs": 200,
+     "completed": 0,
+     "completion": 0.0,
+     "completion_95": [
+      0.0,
+      0.0188
+     ],
+     "progress": 0.1531,
+     "rms_mm": null,
+     "max_mm": null,
+     "speed_time_s": null,
+     "junctions": 211,
+     "recognised": 94,
+     "named": 0,
+     "false_junctions": 191,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 194
+    },
+    "crossings": {
+     "runs": 200,
+     "completed": 0,
+     "completion": 0.0,
+     "completion_95": [
+      0.0,
+      0.0188
+     ],
+     "progress": 0.1574,
+     "rms_mm": null,
+     "max_mm": null,
+     "speed_time_s": null,
+     "junctions": 195,
+     "recognised": 193,
+     "named": 156,
+     "false_junctions": 274,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 244
+    },
+    "junctions": {
+     "runs": 200,
+     "completed": 0,
+     "completion": 0.0,
+     "completion_95": [
+      0.0,
+      0.0188
+     ],
+     "progress": 0.1425,
+     "rms_mm": null,
+     "max_mm": null,
+     "speed_time_s": null,
+     "junctions": 188,
+     "recognised": 149,
+     "named": 83,
+     "false_junctions": 237,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 207
+    },
+    "mixed": {
+     "runs": 200,
+     "completed": 1,
+     "completion": 0.005,
+     "completion_95": [
+      0.0009,
+      0.0278
+     ],
+     "progress": 0.1547,
+     "rms_mm": 5.809,
+     "max_mm": 15.36,
+     "speed_time_s": 9.24,
+     "junctions": 167,
+     "recognised": 126,
+     "named": 81,
+     "false_junctions": 277,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 216
+    },
+    "course": {
+     "runs": 200,
+     "completed": 0,
+     "completion": 0.0,
+     "completion_95": [
+      0.0,
+      0.0188
+     ],
+     "progress": 0.2173,
+     "rms_mm": null,
+     "max_mm": null,
+     "speed_time_s": null,
+     "junctions": 199,
+     "recognised": 189,
+     "named": 169,
+     "false_junctions": 401,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 339
+    },
+    "all": {
+     "runs": 1400,
+     "completed": 5,
+     "completion": 0.0036,
+     "completion_95": [
+      0.0015,
+      0.0083
+     ],
+     "progress": 0.1775,
+     "rms_mm": 4.351,
+     "max_mm": 15.36,
+     "speed_time_s": 8.33,
+     "junctions": 960,
+     "recognised": 751,
+     "named": 489,
+     "false_junctions": 2003,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 1621
+    }
+   },
+   "drift": {
+    "straight": {
+     "runs": 200,
+     "completed": 200,
+     "completion": 1.0,
+     "completion_95": [
+      0.9812,
+      1.0
+     ],
+     "progress": 1.0,
+     "rms_mm": 3.88,
+     "max_mm": 7.65,
+     "speed_time_s": 7.34,
+     "junctions": 0,
+     "recognised": 0,
+     "named": 0,
+     "false_junctions": 0,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "curves": {
+     "runs": 200,
+     "completed": 106,
+     "completion": 0.53,
+     "completion_95": [
+      0.4609,
+      0.598
+     ],
+     "progress": 0.7109,
+     "rms_mm": 109.15,
+     "max_mm": 1000.0,
+     "speed_time_s": 16.69,
+     "junctions": 0,
+     "recognised": 0,
+     "named": 0,
+     "false_junctions": 23,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 13
+    },
+    "corners": {
+     "runs": 200,
+     "completed": 0,
+     "completion": 0.0,
+     "completion_95": [
+      0.0,
+      0.0188
+     ],
+     "progress": 0.1823,
+     "rms_mm": null,
+     "max_mm": null,
+     "speed_time_s": null,
+     "junctions": 292,
+     "recognised": 133,
+     "named": 0,
+     "false_junctions": 43,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 108
+    },
+    "crossings": {
+     "runs": 200,
+     "completed": 2,
+     "completion": 0.01,
+     "completion_95": [
+      0.0027,
+      0.0357
+     ],
+     "progress": 0.3057,
+     "rms_mm": 4.065,
+     "max_mm": 6.18,
+     "speed_time_s": 6.82,
+     "junctions": 431,
+     "recognised": 413,
+     "named": 358,
+     "false_junctions": 46,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 202
+    },
+    "junctions": {
+     "runs": 200,
+     "completed": 1,
+     "completion": 0.005,
+     "completion_95": [
+      0.0009,
+      0.0278
+     ],
+     "progress": 0.1987,
+     "rms_mm": 4.353,
+     "max_mm": 7.0,
+     "speed_time_s": 8.95,
+     "junctions": 311,
+     "recognised": 239,
+     "named": 143,
+     "false_junctions": 51,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 126
+    },
+    "mixed": {
+     "runs": 200,
+     "completed": 8,
+     "completion": 0.04,
+     "completion_95": [
+      0.0204,
+      0.0769
+     ],
+     "progress": 0.3151,
+     "rms_mm": 5.034,
+     "max_mm": 15.63,
+     "speed_time_s": 12.58,
+     "junctions": 352,
+     "recognised": 258,
+     "named": 169,
+     "false_junctions": 40,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 125
+    },
+    "course": {
+     "runs": 200,
+     "completed": 107,
+     "completion": 0.535,
+     "completion_95": [
+      0.4659,
+      0.6028
+     ],
+     "progress": 0.7287,
+     "rms_mm": 5.072,
+     "max_mm": 30.63,
+     "speed_time_s": 12.09,
+     "junctions": 610,
+     "recognised": 593,
+     "named": 564,
+     "false_junctions": 40,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 275
+    },
+    "all": {
+     "runs": 1400,
+     "completed": 424,
+     "completion": 0.3029,
+     "completion_95": [
+      0.2794,
+      0.3274
+     ],
+     "progress": 0.4916,
+     "rms_mm": 54.705,
+     "max_mm": 1000.0,
+     "speed_time_s": 10.98,
+     "junctions": 1996,
+     "recognised": 1636,
+     "named": 1234,
+     "false_junctions": 243,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 849
+    }
+   },
+   "dirt": {
+    "straight": {
+     "runs": 200,
+     "completed": 200,
+     "completion": 1.0,
+     "completion_95": [
+      0.9812,
+      1.0
+     ],
+     "progress": 1.0,
+     "rms_mm": 3.836,
+     "max_mm": 6.92,
+     "speed_time_s": 7.34,
+     "junctions": 0,
+     "recognised": 0,
+     "named": 0,
+     "false_junctions": 0,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "curves": {
+     "runs": 200,
+     "completed": 107,
+     "completion": 0.535,
+     "completion_95": [
+      0.4659,
+      0.6028
+     ],
+     "progress": 0.7198,
+     "rms_mm": 109.653,
+     "max_mm": 1000.0,
+     "speed_time_s": 16.88,
+     "junctions": 0,
+     "recognised": 0,
+     "named": 0,
+     "false_junctions": 34,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 17
+    },
+    "corners": {
+     "runs": 200,
+     "completed": 0,
+     "completion": 0.0,
+     "completion_95": [
+      0.0,
+      0.0188
+     ],
+     "progress": 0.1851,
+     "rms_mm": null,
+     "max_mm": null,
+     "speed_time_s": null,
+     "junctions": 296,
+     "recognised": 134,
+     "named": 0,
+     "false_junctions": 53,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 113
+    },
+    "crossings": {
+     "runs": 200,
+     "completed": 0,
+     "completion": 0.0,
+     "completion_95": [
+      0.0,
+      0.0188
+     ],
+     "progress": 0.2862,
+     "rms_mm": null,
+     "max_mm": null,
+     "speed_time_s": null,
+     "junctions": 410,
+     "recognised": 406,
+     "named": 334,
+     "false_junctions": 48,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 206
+    },
+    "junctions": {
+     "runs": 200,
+     "completed": 1,
+     "completion": 0.005,
+     "completion_95": [
+      0.0009,
+      0.0278
+     ],
+     "progress": 0.2013,
+     "rms_mm": 3.921,
+     "max_mm": 6.16,
+     "speed_time_s": 8.98,
+     "junctions": 316,
+     "recognised": 243,
+     "named": 143,
+     "false_junctions": 49,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 130
+    },
+    "mixed": {
+     "runs": 200,
+     "completed": 8,
+     "completion": 0.04,
+     "completion_95": [
+      0.0204,
+      0.0769
+     ],
+     "progress": 0.3181,
+     "rms_mm": 5.112,
+     "max_mm": 15.33,
+     "speed_time_s": 12.71,
+     "junctions": 353,
+     "recognised": 263,
+     "named": 160,
+     "false_junctions": 53,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 139
+    },
+    "course": {
+     "runs": 200,
+     "completed": 86,
+     "completion": 0.43,
+     "completion_95": [
+      0.3633,
+      0.4993
+     ],
+     "progress": 0.6775,
+     "rms_mm": 6.336,
+     "max_mm": 86.14,
+     "speed_time_s": 12.3,
+     "junctions": 573,
+     "recognised": 559,
+     "named": 499,
+     "false_junctions": 64,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 286
+    },
+    "all": {
+     "runs": 1400,
+     "completed": 402,
+     "completion": 0.2871,
+     "completion_95": [
+      0.2641,
+      0.3114
+     ],
+     "progress": 0.484,
+     "rms_mm": 56.717,
+     "max_mm": 1000.0,
+     "speed_time_s": 11.05,
+     "junctions": 1948,
+     "recognised": 1605,
+     "named": 1136,
+     "false_junctions": 301,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 891
+    }
+   },
+   "stuck_on": {
+    "straight": {
+     "runs": 200,
+     "completed": 88,
+     "completion": 0.44,
+     "completion_95": [
+      0.373,
+      0.5093
+     ],
+     "progress": 0.8577,
+     "rms_mm": 161.833,
+     "max_mm": 1000.0,
+     "speed_time_s": 9.82,
+     "junctions": 0,
+     "recognised": 0,
+     "named": 0,
+     "false_junctions": 179,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 102
+    },
+    "curves": {
+     "runs": 200,
+     "completed": 18,
+     "completion": 0.09,
+     "completion_95": [
+      0.0577,
+      0.1378
+     ],
+     "progress": 0.4102,
+     "rms_mm": 146.26,
+     "max_mm": 1000.0,
+     "speed_time_s": 22.11,
+     "junctions": 0,
+     "recognised": 0,
+     "named": 0,
+     "false_junctions": 616,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 366
+    },
+    "corners": {
+     "runs": 200,
+     "completed": 0,
+     "completion": 0.0,
+     "completion_95": [
+      0.0,
+      0.0188
+     ],
+     "progress": 0.2197,
+     "rms_mm": null,
+     "max_mm": null,
+     "speed_time_s": null,
+     "junctions": 326,
+     "recognised": 161,
+     "named": 0,
+     "false_junctions": 331,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 283
+    },
+    "crossings": {
+     "runs": 200,
+     "completed": 1,
+     "completion": 0.005,
+     "completion_95": [
+      0.0009,
+      0.0278
+     ],
+     "progress": 0.3245,
+     "rms_mm": 7.609,
+     "max_mm": 30.6,
+     "speed_time_s": 24.82,
+     "junctions": 445,
+     "recognised": 428,
+     "named": 357,
+     "false_junctions": 788,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 567
+    },
+    "junctions": {
+     "runs": 200,
+     "completed": 0,
+     "completion": 0.0,
+     "completion_95": [
+      0.0,
+      0.0188
+     ],
+     "progress": 0.2151,
+     "rms_mm": null,
+     "max_mm": null,
+     "speed_time_s": null,
+     "junctions": 313,
+     "recognised": 241,
+     "named": 126,
+     "false_junctions": 383,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 333
+    },
+    "mixed": {
+     "runs": 200,
+     "completed": 2,
+     "completion": 0.01,
+     "completion_95": [
+      0.0027,
+      0.0357
+     ],
+     "progress": 0.2878,
+     "rms_mm": 4.975,
+     "max_mm": 12.88,
+     "speed_time_s": 12.11,
+     "junctions": 309,
+     "recognised": 234,
+     "named": 129,
+     "false_junctions": 499,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 390
+    },
+    "course": {
+     "runs": 200,
+     "completed": 13,
+     "completion": 0.065,
+     "completion_95": [
+      0.0384,
+      0.108
+     ],
+     "progress": 0.4363,
+     "rms_mm": 73.097,
+     "max_mm": 472.43,
+     "speed_time_s": 13.2,
+     "junctions": 391,
+     "recognised": 360,
+     "named": 305,
+     "false_junctions": 686,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 572
+    },
+    "all": {
+     "runs": 1400,
+     "completed": 122,
+     "completion": 0.0871,
+     "completion_95": [
+      0.0735,
+      0.1031
+     ],
+     "progress": 0.393,
+     "rms_mm": 150.392,
+     "max_mm": 1000.0,
+     "speed_time_s": 12.15,
+     "junctions": 1784,
+     "recognised": 1424,
+     "named": 917,
+     "false_junctions": 3482,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 2613
+    }
+   },
+   "stuck_off": {
+    "straight": {
+     "runs": 200,
+     "completed": 200,
+     "completion": 1.0,
+     "completion_95": [
+      0.9812,
+      1.0
+     ],
+     "progress": 1.0,
+     "rms_mm": 7.275,
+     "max_mm": 25.73,
+     "speed_time_s": 7.32,
+     "junctions": 0,
+     "recognised": 0,
+     "named": 0,
+     "false_junctions": 0,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "curves": {
+     "runs": 200,
+     "completed": 68,
+     "completion": 0.34,
+     "completion_95": [
+      0.2779,
+      0.4081
+     ],
+     "progress": 0.5647,
+     "rms_mm": 5.167,
+     "max_mm": 18.57,
+     "speed_time_s": 16.33,
+     "junctions": 0,
+     "recognised": 0,
+     "named": 0,
+     "false_junctions": 16,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 13
+    },
+    "corners": {
+     "runs": 200,
+     "completed": 0,
+     "completion": 0.0,
+     "completion_95": [
+      0.0,
+      0.0188
+     ],
+     "progress": 0.1838,
+     "rms_mm": null,
+     "max_mm": null,
+     "speed_time_s": null,
+     "junctions": 293,
+     "recognised": 117,
+     "named": 0,
+     "false_junctions": 24,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 105
+    },
+    "crossings": {
+     "runs": 200,
+     "completed": 67,
+     "completion": 0.335,
+     "completion_95": [
+      0.2732,
+      0.403
+     ],
+     "progress": 0.4988,
+     "rms_mm": 7.481,
+     "max_mm": 24.42,
+     "speed_time_s": 8.38,
+     "junctions": 657,
+     "recognised": 339,
+     "named": 257,
+     "false_junctions": 34,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 133
+    },
+    "junctions": {
+     "runs": 200,
+     "completed": 1,
+     "completion": 0.005,
+     "completion_95": [
+      0.0009,
+      0.0278
+     ],
+     "progress": 0.2004,
+     "rms_mm": 17.192,
+     "max_mm": 22.21,
+     "speed_time_s": 9.14,
+     "junctions": 315,
+     "recognised": 195,
+     "named": 110,
+     "false_junctions": 20,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 100
+    },
+    "mixed": {
+     "runs": 200,
+     "completed": 6,
+     "completion": 0.03,
+     "completion_95": [
+      0.0138,
+      0.0639
+     ],
+     "progress": 0.2851,
+     "rms_mm": 6.06,
+     "max_mm": 20.36,
+     "speed_time_s": 10.99,
+     "junctions": 324,
+     "recognised": 168,
+     "named": 96,
+     "false_junctions": 18,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 93
+    },
+    "course": {
+     "runs": 200,
+     "completed": 30,
+     "completion": 0.15,
+     "completion_95": [
+      0.1071,
+      0.2061
+     ],
+     "progress": 0.5189,
+     "rms_mm": 5.222,
+     "max_mm": 22.18,
+     "speed_time_s": 12.56,
+     "junctions": 484,
+     "recognised": 269,
+     "named": 233,
+     "false_junctions": 19,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 170
+    },
+    "all": {
+     "runs": 1400,
+     "completed": 372,
+     "completion": 0.2657,
+     "completion_95": [
+      0.2432,
+      0.2895
+     ],
+     "progress": 0.4645,
+     "rms_mm": 6.856,
+     "max_mm": 25.73,
+     "speed_time_s": 9.64,
+     "junctions": 2073,
+     "recognised": 1088,
+     "named": 696,
+     "false_junctions": 131,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 614
+    }
+   },
+   "dropouts": {
+    "straight": {
+     "runs": 200,
+     "completed": 200,
+     "completion": 1.0,
+     "completion_95": [
+      0.9812,
+      1.0
+     ],
+     "progress": 1.0,
+     "rms_mm": 3.781,
+     "max_mm": 6.92,
+     "speed_time_s": 7.35,
+     "junctions": 0,
+     "recognised": 0,
+     "named": 0,
+     "false_junctions": 0,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "curves": {
+     "runs": 200,
+     "completed": 106,
+     "completion": 0.53,
+     "completion_95": [
+      0.4609,
+      0.598
+     ],
+     "progress": 0.7174,
+     "rms_mm": 79.334,
+     "max_mm": 1000.0,
+     "speed_time_s": 16.73,
+     "junctions": 0,
+     "recognised": 0,
+     "named": 0,
+     "false_junctions": 27,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 15
+    },
+    "corners": {
+     "runs": 200,
+     "completed": 0,
+     "completion": 0.0,
+     "completion_95": [
+      0.0,
+      0.0188
+     ],
+     "progress": 0.1849,
+     "rms_mm": null,
+     "max_mm": null,
+     "speed_time_s": null,
+     "junctions": 295,
+     "recognised": 131,
+     "named": 0,
+     "false_junctions": 41,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 115
+    },
+    "crossings": {
+     "runs": 200,
+     "completed": 0,
+     "completion": 0.0,
+     "completion_95": [
+      0.0,
+      0.0188
+     ],
+     "progress": 0.2946,
+     "rms_mm": null,
+     "max_mm": null,
+     "speed_time_s": null,
+     "junctions": 421,
+     "recognised": 412,
+     "named": 339,
+     "false_junctions": 46,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 205
+    },
+    "junctions": {
+     "runs": 200,
+     "completed": 1,
+     "completion": 0.005,
+     "completion_95": [
+      0.0009,
+      0.0278
+     ],
+     "progress": 0.2017,
+     "rms_mm": 4.239,
+     "max_mm": 6.69,
+     "speed_time_s": 8.96,
+     "junctions": 319,
+     "recognised": 243,
+     "named": 140,
+     "false_junctions": 35,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 117
+    },
+    "mixed": {
+     "runs": 200,
+     "completed": 10,
+     "completion": 0.05,
+     "completion_95": [
+      0.0274,
+      0.0896
+     ],
+     "progress": 0.3203,
+     "rms_mm": 5.33,
+     "max_mm": 17.68,
+     "speed_time_s": 12.61,
+     "junctions": 355,
+     "recognised": 258,
+     "named": 154,
+     "false_junctions": 43,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 129
+    },
+    "course": {
+     "runs": 200,
+     "completed": 85,
+     "completion": 0.425,
+     "completion_95": [
+      0.3585,
+      0.4943
+     ],
+     "progress": 0.6689,
+     "rms_mm": 5.827,
+     "max_mm": 61.92,
+     "speed_time_s": 12.54,
+     "junctions": 576,
+     "recognised": 545,
+     "named": 492,
+     "false_junctions": 53,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 265
+    },
+    "all": {
+     "runs": 1400,
+     "completed": 402,
+     "completion": 0.2871,
+     "completion_95": [
+      0.2641,
+      0.3114
+     ],
+     "progress": 0.484,
+     "rms_mm": 40.922,
+     "max_mm": 1000.0,
+     "speed_time_s": 11.05,
+     "junctions": 1966,
+     "recognised": 1589,
+     "named": 1125,
+     "false_junctions": 245,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 846
+    }
+   },
+   "jitter": {
+    "straight": {
+     "runs": 200,
+     "completed": 200,
+     "completion": 1.0,
+     "completion_95": [
+      0.9812,
+      1.0
+     ],
+     "progress": 1.0,
+     "rms_mm": 3.854,
+     "max_mm": 6.92,
+     "speed_time_s": 7.34,
+     "junctions": 0,
+     "recognised": 0,
+     "named": 0,
+     "false_junctions": 0,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "curves": {
+     "runs": 200,
+     "completed": 103,
+     "completion": 0.515,
+     "completion_95": [
+      0.4461,
+      0.5833
+     ],
+     "progress": 0.7152,
+     "rms_mm": 80.452,
+     "max_mm": 1000.0,
+     "speed_time_s": 16.56,
+     "junctions": 0,
+     "recognised": 0,
+     "named": 0,
+     "false_junctions": 34,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 18
+    },
+    "corners": {
+     "runs": 200,
+     "completed": 0,
+     "completion": 0.0,
+     "completion_95": [
+      0.0,
+      0.0188
+     ],
+     "progress": 0.1817,
+     "rms_mm": null,
+     "max_mm": null,
+     "speed_time_s": null,
+     "junctions": 291,
+     "recognised": 129,
+     "named": 0,
+     "false_junctions": 45,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 107
+    },
+    "crossings": {
+     "runs": 200,
+     "completed": 0,
+     "completion": 0.0,
+     "completion_95": [
+      0.0,
+      0.0188
+     ],
+     "progress": 0.2965,
+     "rms_mm": null,
+     "max_mm": null,
+     "speed_time_s": null,
+     "junctions": 420,
+     "recognised": 414,
+     "named": 343,
+     "false_junctions": 43,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 204
+    },
+    "junctions": {
+     "runs": 200,
+     "completed": 1,
+     "completion": 0.005,
+     "completion_95": [
+      0.0009,
+      0.0278
+     ],
+     "progress": 0.2001,
+     "rms_mm": 4.426,
+     "max_mm": 6.73,
+     "speed_time_s": 8.96,
+     "junctions": 314,
+     "recognised": 239,
+     "named": 141,
+     "false_junctions": 46,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 124
+    },
+    "mixed": {
+     "runs": 200,
+     "completed": 6,
+     "completion": 0.03,
+     "completion_95": [
+      0.0138,
+      0.0639
+     ],
+     "progress": 0.3124,
+     "rms_mm": 4.976,
+     "max_mm": 17.5,
+     "speed_time_s": 12.96,
+     "junctions": 351,
+     "recognised": 259,
+     "named": 159,
+     "false_junctions": 43,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 131
+    },
+    "course": {
+     "runs": 200,
+     "completed": 87,
+     "completion": 0.435,
+     "completion_95": [
+      0.3682,
+      0.5043
+     ],
+     "progress": 0.6747,
+     "rms_mm": 5.149,
+     "max_mm": 17.55,
+     "speed_time_s": 12.23,
+     "junctions": 576,
+     "recognised": 561,
+     "named": 508,
+     "false_junctions": 49,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 281
+    },
+    "all": {
+     "runs": 1400,
+     "completed": 397,
+     "completion": 0.2836,
+     "completion_95": [
+      0.2606,
+      0.3077
+     ],
+     "progress": 0.483,
+     "rms_mm": 41.146,
+     "max_mm": 1000.0,
+     "speed_time_s": 10.89,
+     "junctions": 1952,
+     "recognised": 1602,
+     "named": 1151,
+     "false_junctions": 260,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 865
+    }
+   },
+   "push": {
+    "straight": {
+     "runs": 200,
+     "completed": 81,
+     "completion": 0.405,
+     "completion_95": [
+      0.3394,
+      0.4742
+     ],
+     "progress": 0.6691,
+     "rms_mm": 3.756,
+     "max_mm": 6.65,
+     "speed_time_s": 7.38,
+     "junctions": 0,
+     "recognised": 0,
+     "named": 0,
+     "false_junctions": 0,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 0
+    },
+    "curves": {
+     "runs": 200,
+     "completed": 32,
+     "completion": 0.16,
+     "completion_95": [
+      0.1157,
+      0.2171
+     ],
+     "progress": 0.3672,
+     "rms_mm": 5.531,
+     "max_mm": 14.01,
+     "speed_time_s": 18.49,
+     "junctions": 0,
+     "recognised": 0,
+     "named": 0,
+     "false_junctions": 53,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 26
+    },
+    "corners": {
+     "runs": 200,
+     "completed": 0,
+     "completion": 0.0,
+     "completion_95": [
+      0.0,
+      0.0188
+     ],
+     "progress": 0.1805,
+     "rms_mm": null,
+     "max_mm": null,
+     "speed_time_s": null,
+     "junctions": 283,
+     "recognised": 126,
+     "named": 0,
+     "false_junctions": 52,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 109
+    },
+    "crossings": {
+     "runs": 200,
+     "completed": 0,
+     "completion": 0.0,
+     "completion_95": [
+      0.0,
+      0.0188
+     ],
+     "progress": 0.2805,
+     "rms_mm": null,
+     "max_mm": null,
+     "speed_time_s": null,
+     "junctions": 395,
+     "recognised": 390,
+     "named": 316,
+     "false_junctions": 71,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 209
+    },
+    "junctions": {
+     "runs": 200,
+     "completed": 1,
+     "completion": 0.005,
+     "completion_95": [
+      0.0009,
+      0.0278
+     ],
+     "progress": 0.1943,
+     "rms_mm": 4.163,
+     "max_mm": 6.16,
+     "speed_time_s": 9.08,
+     "junctions": 297,
+     "recognised": 222,
+     "named": 131,
+     "false_junctions": 58,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 124
+    },
+    "mixed": {
+     "runs": 200,
+     "completed": 3,
+     "completion": 0.015,
+     "completion_95": [
+      0.0051,
+      0.0432
+     ],
+     "progress": 0.2488,
+     "rms_mm": 4.636,
+     "max_mm": 10.93,
+     "speed_time_s": 14.74,
+     "junctions": 282,
+     "recognised": 210,
+     "named": 127,
+     "false_junctions": 65,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 125
+    },
+    "course": {
+     "runs": 200,
+     "completed": 35,
+     "completion": 0.175,
+     "completion_95": [
+      0.1286,
+      0.2336
+     ],
+     "progress": 0.4318,
+     "rms_mm": 4.557,
+     "max_mm": 16.03,
+     "speed_time_s": 14.83,
+     "junctions": 390,
+     "recognised": 374,
+     "named": 335,
+     "false_junctions": 105,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 218
+    },
+    "all": {
+     "runs": 1400,
+     "completed": 152,
+     "completion": 0.1086,
+     "completion_95": [
+      0.0933,
+      0.126
+     ],
+     "progress": 0.3389,
+     "rms_mm": 4.391,
+     "max_mm": 16.03,
+     "speed_time_s": 11.59,
+     "junctions": 1647,
+     "recognised": 1322,
+     "named": 909,
+     "false_junctions": 404,
+     "searches": 0,
+     "found_again": 0,
+     "search_ms_max": 0,
+     "bad_pwm": 0,
+     "hard_reversals": 811
+    }
+   }
+  }
+ },
+ "stops": {
+  "new": {
+   "line_ends": {
+    "runs": 1400,
+    "stopped": 1400,
+    "stop_ms_median": 2435,
+    "stop_ms_max": 2446,
+    "run_on_mm_max": 60.2
+   },
+   "sensor_dead": {
+    "runs": 1400,
+    "stopped": 1400,
+    "stop_ms_median": 23,
+    "stop_ms_max": 25,
+    "run_on_mm_max": 0.0
+   },
+   "hang": {
+    "runs": 1400,
+    "stopped": 1400,
+    "stop_ms_median": 151,
+    "stop_ms_max": 151,
+    "run_on_mm_max": 0.0
+   }
+  },
+  "left": {
+   "line_ends": {
+    "runs": 1400,
+    "stopped": 1,
+    "stop_ms_median": 57435,
+    "stop_ms_max": 57435,
+    "run_on_mm_max": 29505.3
+   },
+   "sensor_dead": {
+    "runs": 1400,
+    "stopped": 0,
+    "stop_ms_median": 0.0,
+    "stop_ms_max": null,
+    "run_on_mm_max": 0.0
+   },
+   "hang": {
+    "runs": 1400,
+    "stopped": 0,
+    "stop_ms_median": 0.0,
+    "stop_ms_max": null,
+    "run_on_mm_max": 0.0
+   }
+  }
+ },
+ "chip": {
+  "runs": [
+   {
+    "chip": "ATmega328P at 16 MHz, emulated with avr8js",
+    "simulated_ms": 15726,
+    "control_steps": 3145,
+    "cycles_median": 4255,
+    "cycles_p99": 4389,
+    "cycles_max": 4450,
+    "step_us_max": 278.125,
+    "share_of_5_ms_percent": 5.56,
+    "stack_bytes_max": 155,
+    "telemetry_lines": 157,
+    "last_line": "$LF,15700,7,0,4,0,0,0,4,0,0*0E",
+    "compared": 3145,
+    "equal": 3145,
+    "first_difference": null,
+    "ok": true
+   },
+   {
+    "chip": "ATmega328P at 16 MHz, emulated with avr8js",
+    "simulated_ms": 14201,
+    "control_steps": 2840,
+    "cycles_median": 4255,
+    "cycles_p99": 4389,
+    "cycles_max": 4450,
+    "step_us_max": 278.125,
+    "share_of_5_ms_percent": 5.56,
+    "stack_bytes_max": 155,
+    "telemetry_lines": 141,
+    "last_line": "$LF,14100,7,0,4,0,0,0,4,0,0*09",
+    "compared": 2840,
+    "equal": 2840,
+    "first_difference": null,
+    "ok": true
+   },
+   {
+    "chip": "ATmega328P at 16 MHz, emulated with avr8js",
+    "simulated_ms": 14231,
+    "control_steps": 2846,
+    "cycles_median": 4273,
+    "cycles_p99": 4389,
+    "cycles_max": 4450,
+    "step_us_max": 278.125,
+    "share_of_5_ms_percent": 5.56,
+    "stack_bytes_max": 155,
+    "telemetry_lines": 142,
+    "last_line": "$LF,14200,7,0,12,0,0,0,4,0,0*3D",
+    "compared": 2846,
+    "equal": 2846,
+    "first_difference": null,
+    "ok": true
+   },
+   {
+    "chip": "ATmega328P at 16 MHz, emulated with avr8js",
+    "simulated_ms": 13471,
+    "control_steps": 2694,
+    "cycles_median": 4255,
+    "cycles_p99": 4392,
+    "cycles_max": 4450,
+    "step_us_max": 278.125,
+    "share_of_5_ms_percent": 5.56,
+    "stack_bytes_max": 155,
+    "telemetry_lines": 134,
+    "last_line": "$LF,13400,7,0,4,0,0,0,4,0,0*0B",
+    "compared": 2694,
+    "equal": 2694,
+    "first_difference": null,
+    "ok": true
+   }
+  ],
+  "watchdog": {
+   "chip": "ATmega328P at 16 MHz, emulated with avr8js",
+   "simulated_ms": 3065,
+   "control_steps": 9688,
+   "cycles_median": 698,
+   "cycles_p99": 4260,
+   "cycles_max": 4397,
+   "step_us_max": 274.8125,
+   "share_of_5_ms_percent": 5.5,
+   "stack_bytes_max": 155,
+   "telemetry_lines": 34,
+   "last_line": "$LF,400,8,2,4,0,0,0,0,0,0*00",
+   "resets": 1,
+   "motors_off_after_reset_ms": 0.262,
+   "state_after_reset": 8,
+   "fault_after_reset": 2,
+   "ok": true
+  },
+  "memory": {
+   "flash": 10444,
+   "ram": 488
+  }
+ },
+ "not_completed": [
+  {
+   "family": "course",
+   "trouble": "gaps",
+   "seed": 364923553341,
+   "fault": "line_lost",
+   "progress": 0.7192
+  },
+  {
+   "family": "junctions",
+   "trouble": "noise",
+   "seed": 364923553393,
+   "fault": "line_lost",
+   "progress": 0.4566
+  },
+  {
+   "family": "junctions",
+   "trouble": "dropouts",
+   "seed": 364923553316,
+   "fault": "line_lost",
+   "progress": 0.8041
+  },
+  {
+   "family": "junctions",
+   "trouble": "dropouts",
+   "seed": 364923553342,
+   "fault": "line_lost",
+   "progress": 0.4458
+  },
+  {
+   "family": "junctions",
+   "trouble": "dropouts",
+   "seed": 364923553381,
+   "fault": "line_lost",
+   "progress": 0.3544
+  },
+  {
+   "family": "junctions",
+   "trouble": "dropouts",
+   "seed": 364923553390,
+   "fault": "line_lost",
+   "progress": 0.2268
+  },
+  {
+   "family": "junctions",
+   "trouble": "dropouts",
+   "seed": 364923553437,
+   "fault": "line_lost",
+   "progress": 0.6597
+  },
+  {
+   "family": "junctions",
+   "trouble": "dropouts",
+   "seed": 364923553455,
+   "fault": "line_lost",
+   "progress": 0.7291
+  },
+  {
+   "family": "course",
+   "trouble": "dropouts",
+   "seed": 364923553333,
+   "fault": "line_lost",
+   "progress": 0.4685
+  },
+  {
+   "family": "course",
+   "trouble": "dropouts",
+   "seed": 364923553380,
+   "fault": "line_lost",
+   "progress": 0.8437
+  },
+  {
+   "family": "course",
+   "trouble": "dropouts",
+   "seed": 364923553381,
+   "fault": "line_lost",
+   "progress": 0.0877
+  },
+  {
+   "family": "course",
+   "trouble": "dropouts",
+   "seed": 364923553412,
+   "fault": "line_lost",
+   "progress": 0.5543
+  },
+  {
+   "family": "course",
+   "trouble": "jitter",
+   "seed": 364923553407,
+   "fault": "line_lost",
+   "progress": 0.4131
+  },
+  {
+   "family": "crossings",
+   "trouble": "push",
+   "seed": 364923553377,
+   "fault": "line_lost",
+   "progress": 0.1668
+  },
+  {
+   "family": "crossings",
+   "trouble": "push",
+   "seed": 364923553466,
+   "fault": "line_lost",
+   "progress": 0.5814
+  },
+  {
+   "family": "mixed",
+   "trouble": "push",
+   "seed": 364923553344,
+   "fault": "line_lost",
+   "progress": 0.8609
+  },
+  {
+   "family": "mixed",
+   "trouble": "push",
+   "seed": 364923553470,
+   "fault": "line_lost",
+   "progress": 0.3396
+  }
+ ]
+}

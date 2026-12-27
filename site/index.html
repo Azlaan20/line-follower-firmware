@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Line follower: the firmware core on a simulated robot</title>
+<meta name="description" content="The C++ control core of a line-following robot, compiled to WebAssembly, drives a simulated robot. Break a sensor, push the robot or end the line and see what it does.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' data:">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>Line follower: the firmware core on a simulated robot</h1>
+    <p class="notice"><strong>This is a simulation, calculated now in your browser.</strong> The control core is the same C++ code that is built for the ATmega328P. Robot, track and faults are models. No real robot was tested.</p>
+  </header>
+
+  <div class="tabs" id="troubles" role="group" aria-label="What goes wrong"></div>
+  <p id="note" class="origin"></p>
+
+  <div class="controls">
+    <button id="play" type="button">Pause</button>
+    <button id="again" type="button">Start again</button>
+    <label>Track <select id="family"></select></label>
+    <label>Number <input id="seed" type="number" min="1" max="9999" value="1"></label>
+    <label>Speed <select id="speed"><option value="1">1×</option><option value="3" selected>3×</option><option value="0.25">¼×</option></select></label>
+    <label id="oldlabel"><input id="old" type="checkbox"> way of the 2023 sketch</label>
+  </div>
+
+  <dl class="tiles">
+    <div><dt>State</dt><dd id="state">–</dd></div>
+    <div><dt>Way done</dt><dd id="progress">–</dd></div>
+    <div><dt>Distance to the line (RMS)</dt><dd id="rms">–</dd></div>
+    <div><dt>Junctions named right</dt><dd id="junctions">–</dd></div>
+    <div><dt>Searches</dt><dd id="searches">–</dd></div>
+  </dl>
+
+  <figure>
+    <canvas id="plot" role="img" aria-label="Track from above with the robot and the way it took"></canvas>
+    <div class="bar">
+      <div><span>Sensors</span><ol id="sensors" aria-label="Sensors from left to right"><li></li><li></li><li></li><li></li><li></li></ol></div>
+      <div><span>Left motor</span><meter id="left" min="-255" max="255"></meter><output id="leftv"></output></div>
+      <div><span>Right motor</span><meter id="right" min="-255" max="255"></meter><output id="rightv"></output></div>
+    </div>
+  </figure>
+  <p id="result" class="origin" role="status"></p>
+
+  <section>
+    <h2>What to look at</h2>
+    <ul>
+      <li>Five sensors see only dark or light. The colour of the way shows what the robot is doing: following, at a junction, searching.</li>
+      <li>If something is wrong, the robot has to finish or to stop. It must not drive on blindly.</li>
+      <li>With a broken sensor it often stops before the end. In the scored test it finished 39 % of the tracks with a sensor stuck on and 62 % with a dead one, and stopped in all others.</li>
+      <li>Tracks 1 to 3 also have the way of the sketch from 2023, calculated in advance. Its route is fixed in the code for one track, so it fails on most others.</li>
+    </ul>
+    <p>The scored result on 18,200 new runs is in the <a href="https://github.com/Azlaan20/line-follower-firmware#results">README</a>. The runs shown here are examples.</p>
+  </section>
+
+  <footer>
+    <p>Code: <a href="https://github.com/Azlaan20/line-follower-firmware">github.com/Azlaan20/line-follower-firmware</a>. New work from 2026, based on a <a href="https://github.com/Azlaan20/Arduino_Self_Driving_Car">course robot from 2023</a> by Azlaan Ranjha, Laiba Jabbar and Muneeb Arshad.</p>
+  </footer>
+</main>
+<script src="demo.js"></script>
+</body>
+</html>
