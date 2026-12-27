@@ -20,11 +20,15 @@ jobs:
       - run: uv run --no-project ruff check tools
       - run: uv run --no-project python tools/freeze.py
       - run: uv run --no-project python tools/tables.py --check
-      # with checks for memory errors and undefined behaviour, and the coverage of the control core
-      - run: cmake -S . -B build/checked -G Ninja -DCMAKE_BUILD_TYPE=Debug -DSANITIZE=ON -DCOVERAGE=ON
+      # with checks for memory errors and undefined behaviour
+      - run: cmake -S . -B build/checked -G Ninja -DCMAKE_BUILD_TYPE=Debug -DSANITIZE=ON
       - run: cmake --build build/checked
       - run: ctest --test-dir build/checked --output-on-failure
-      - run: uv run --no-project gcovr -r . --filter lib/linecore/src build/checked --txt --fail-under-line 95 --fail-under-branch 85
+      # coverage in a build of its own, because the checks above add branches that are not in the code
+      - run: cmake -S . -B build/coverage -G Ninja -DCMAKE_BUILD_TYPE=Debug -DCOVERAGE=ON
+      - run: cmake --build build/coverage
+      - run: ctest --test-dir build/coverage --output-on-failure
+      - run: uv run --no-project gcovr -r . --filter lib/linecore/src build/coverage --txt --fail-under-line 95 --fail-under-branch 85
 
   evaluation:
     runs-on: ubuntu-24.04

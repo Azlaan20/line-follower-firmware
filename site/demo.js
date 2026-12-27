@@ -166,6 +166,13 @@ function choose(id) {
   restart();
 }
 
+function fromAddress() {
+  const [t, f, n] = location.hash.slice(1).split("-");
+  $("family").selectedIndex = FAMILIES.includes(f) ? FAMILIES.indexOf(f) : 5;
+  $("seed").value = Number(n) > 0 ? Number(n) : 1;
+  choose((TROUBLES.find((x) => x[1] === t) ?? TROUBLES[0])[0]);
+}
+
 async function main() {
   const nothing = () => 0;  // the standard library asks for files it never uses here
   const wasi = new Proxy({}, { get: () => nothing });
@@ -183,9 +190,6 @@ async function main() {
     b.onclick = () => choose(id);
     $("troubles").append(b);
   }
-  const [t, f, n] = location.hash.slice(1).split("-");
-  $("family").selectedIndex = FAMILIES.includes(f) ? FAMILIES.indexOf(f) : 5;
-  if (Number(n) > 0) $("seed").value = Number(n);
   $("family").onchange = $("seed").onchange = $("again").onclick = restart;
   $("old").onchange = draw;
   $("play").onclick = () => {
@@ -195,7 +199,8 @@ async function main() {
   addEventListener("resize", draw);
   matchMedia("(prefers-color-scheme: dark)").addEventListener("change", draw);
   setPlaying(playing);
-  choose((TROUBLES.find((x) => x[1] === t) ?? TROUBLES[0])[0]);
+  addEventListener("hashchange", fromAddress);
+  fromAddress();
   requestAnimationFrame(frame);
 }
 main().catch((e) => {
