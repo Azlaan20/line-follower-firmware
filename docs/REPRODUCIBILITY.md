@@ -23,7 +23,7 @@ python tools/evaluate.py 182a692efa91a04515e6da81b9e60a22bca5837b --out out/agai
 python tools/compare.py out/again.json results/heldout_2.json
 ```
 
-- All 36,400 simulated runs have to give the same numbers on every computer. CI checks this for every change.
+- All 36,400 simulated runs have to give the same numbers on every computer. CI checks this for every change. The last digit of an average can differ, because Python 3.12 adds up decimals in a more exact way than 3.11.
 - The Arduino tools build a slightly different program on each system: 10,444 bytes on Windows, 10,440 on Linux. Size, stack and time on the emulated chip may therefore differ by up to 1 %.
 - Repeating a run confirms the stored result. It is not a new held-out test.
 - The first run belongs to version 1.0: check out commit `c94151d052f850e1529d6d00e1bf4b52b402641e` and use its hash. Build it with GCC, because its simulator depends on the compiler.
