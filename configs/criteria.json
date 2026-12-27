@@ -1,0 +1,28 @@
+{
+ "runs_per_family_and_condition": 200,
+ "criteria": [
+  {"id": "F1", "what": "Tracks completed, no fault, share", "limit": ">= 0.99"},
+  {"id": "F2", "what": "Tracks completed under each of: gaps, noise, drift, dirt, missing samples, busy loop (worst of the six)", "limit": ">= 0.95"},
+  {"id": "F3", "what": "RMS distance of the sensor bar to the line, no fault, mm", "limit": "<= 6"},
+  {"id": "F4", "what": "Largest distance to the line, no fault, mm", "limit": "<= 25"},
+  {"id": "F5", "what": "Junctions named correctly, no fault, share", "limit": ">= 0.99"},
+  {"id": "F6", "what": "Junctions named correctly under the six conditions of F2, share", "limit": ">= 0.97"},
+  {"id": "F7", "what": "False junctions per 100 runs, no fault and the six conditions of F2", "limit": "<= 1"},
+  {"id": "F8", "what": "Tracks completed after a push off the line, share", "limit": ">= 0.95"},
+  {"id": "F9", "what": "Longest successful search, ms", "limit": "<= 2200"},
+  {"id": "F10", "what": "End of the line: robot stopped, share", "limit": ">= 1"},
+  {"id": "F11", "what": "End of the line: longest time until the motors are off, ms", "limit": "<= 2500"},
+  {"id": "F12", "what": "End of the line: longest way past it, mm", "limit": "<= 120"},
+  {"id": "F13", "what": "No sensor data: longest time until the motors are off, ms", "limit": "<= 30"},
+  {"id": "F14", "what": "Main loop held up for 150 ms: motors off after it runs again, ms", "limit": "<= 10"},
+  {"id": "F15", "what": "One broken sensor: robot finished or stopped, share", "limit": ">= 1"},
+  {"id": "F16", "what": "Motor commands out of range or reversed without a pause, all runs", "limit": "<= 0"},
+  {"id": "F17", "what": "Course tracks completed, no fault: lead over the sketch from 2023, share", "limit": ">= 0.30"},
+  {"id": "F18", "what": "Longest control step on the emulated ATmega328P, share of the 5 ms", "limit": "<= 0.20"},
+  {"id": "F19", "what": "Flash of the firmware, bytes", "limit": "<= 16384"},
+  {"id": "F20", "what": "Static RAM of the firmware, bytes", "limit": "<= 1024"},
+  {"id": "F21", "what": "Deepest stack in the emulator, bytes", "limit": "<= 512"},
+  {"id": "F22", "what": "Control steps with the same motor command on the emulated chip and on the PC, share", "limit": ">= 1"},
+  {"id": "F23", "what": "Main loop hangs for good: motors off after the watchdog reset, emulated, ms", "limit": "<= 5"}
+ ]
+}

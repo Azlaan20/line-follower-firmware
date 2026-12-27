@@ -1,0 +1,144 @@
+{
+ "chosen settings": {
+  "settings": [],
+  "completion_working_sensors": 0.9991,
+  "completion_noise": 0.9964,
+  "completion_stuck_on": 0.275,
+  "completion_stuck_off": 0.6071,
+  "rms_mm": 3.852,
+  "max_mm": 13.3,
+  "false_junctions": 0
+ },
+ "half gain": {
+  "settings": [
+   "kp=46"
+  ],
+  "completion_working_sensors": 0.9772,
+  "completion_noise": 0.975,
+  "completion_stuck_on": 0.2464,
+  "completion_stuck_off": 0.4643,
+  "rms_mm": 5.933,
+  "max_mm": 66.66,
+  "false_junctions": 0
+ },
+ "double gain": {
+  "settings": [
+   "kp=186"
+  ],
+  "completion_working_sensors": 0.9991,
+  "completion_noise": 1.0,
+  "completion_stuck_on": 0.2964,
+  "completion_stuck_off": 0.5679,
+  "rms_mm": 3.344,
+  "max_mm": 15.07,
+  "false_junctions": 1
+ },
+ "with D, 115": {
+  "settings": [
+   "kd=115"
+  ],
+  "completion_working_sensors": 0.9987,
+  "completion_noise": 1.0,
+  "completion_stuck_on": 0.2893,
+  "completion_stuck_off": 0.5036,
+  "rms_mm": 3.895,
+  "max_mm": 14.04,
+  "false_junctions": 0
+ },
+ "with D, 230": {
+  "settings": [
+   "kd=230"
+  ],
+  "completion_working_sensors": 0.9987,
+  "completion_noise": 0.9929,
+  "completion_stuck_on": 0.3071,
+  "completion_stuck_off": 0.575,
+  "rms_mm": 4.073,
+  "max_mm": 10.73,
+  "false_junctions": 1
+ },
+ "with D, 460": {
+  "settings": [
+   "kd=460"
+  ],
+  "completion_working_sensors": 0.9996,
+  "completion_noise": 1.0,
+  "completion_stuck_on": 0.3214,
+  "completion_stuck_off": 0.6,
+  "rms_mm": 4.229,
+  "max_mm": 11.33,
+  "false_junctions": 0
+ },
+ "no debouncing": {
+  "settings": [
+   "debounce=1"
+  ],
+  "completion_working_sensors": 0.875,
+  "completion_noise": 0.0,
+  "completion_stuck_on": 0.2821,
+  "completion_stuck_off": 0.5714,
+  "rms_mm": 4.315,
+  "max_mm": 12.77,
+  "false_junctions": 0
+ },
+ "debouncing 3": {
+  "settings": [
+   "debounce=3"
+  ],
+  "completion_working_sensors": 0.996,
+  "completion_noise": 0.9679,
+  "completion_stuck_on": 0.2786,
+  "completion_stuck_off": 0.5893,
+  "rms_mm": 4.098,
+  "max_mm": 12.01,
+  "false_junctions": 0
+ },
+ "debouncing 8": {
+  "settings": [
+   "debounce=8"
+  ],
+  "completion_working_sensors": 0.9969,
+  "completion_noise": 1.0,
+  "completion_stuck_on": 0.275,
+  "completion_stuck_off": 0.5857,
+  "rms_mm": 3.603,
+  "max_mm": 12.85,
+  "false_junctions": 0
+ },
+ "off-centre check 250 ms": {
+  "settings": [
+   "off_centre_ms=250"
+  ],
+  "completion_working_sensors": 0.9991,
+  "completion_noise": 0.9964,
+  "completion_stuck_on": 0.2714,
+  "completion_stuck_off": 0.5964,
+  "rms_mm": 3.852,
+  "max_mm": 13.3,
+  "false_junctions": 0
+ },
+ "first sweep 400 ms": {
+  "settings": [
+   "search_ms=400"
+  ],
+  "completion_working_sensors": 0.983,
+  "completion_noise": 0.9964,
+  "completion_stuck_on": 0.275,
+  "completion_stuck_off": 0.5929,
+  "rms_mm": 3.852,
+  "max_mm": 13.3,
+  "false_junctions": 0
+ },
+ "first sweep 800 ms": {
+  "settings": [
+   "search_ms=800"
+  ],
+  "completion_working_sensors": 0.9996,
+  "completion_noise": 0.9964,
+  "completion_stuck_on": 0.2821,
+  "completion_stuck_off": 0.6036,
+  "rms_mm": 3.852,
+  "max_mm": 13.3,
+  "false_junctions": 0
+ }
+}
