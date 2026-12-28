@@ -10,15 +10,11 @@ Firmware in C++ for a small robot that follows a line with five infrared sensors
 
 <p align="center"><img src="docs/figures/paths.png" width="820" alt="Two simulated tracks from above. Left: the new firmware completes the track, the sketch from 2023 drives straight on at the third crossing. Right: with a stuck sensor both leave the line, the new firmware stops, the old sketch drives on."></p>
 
-## At a glance
+## What it can do
 
-| | |
-|---|---|
-| **Goal** | A robot program that follows the line reliably and stops safely if it cannot |
-| **My role** | Solo project, developed with AI-assisted programming tools. The robot from 2023 was built in a team of three |
-| **Result** | 100 % of 1,400 new simulated tracks completed without a fault. With a broken sensor the robot finished or stopped in all 2,800 runs |
-| **What I learned** | Separate control code from hardware, so that it can be tested without the robot |
-| **Technology stack** | C++11, Arduino, AVR timers and watchdog, CMake, avr8js, WebAssembly, Python, GitHub Actions |
+The robot should follow the line and stop safely if it cannot. It completed all 1,400 new simulated tracks without a fault. With a broken sensor it finished or stopped in all 2,800 runs.
+
+The robot from 2023 was built in a team of three. This firmware is a solo project, developed with AI-assisted programming tools, in C++11 for Arduino with the AVR timers and watchdog. I learned to keep control code and hardware apart, so that the program can be tested without the robot.
 
 ## Results
 
