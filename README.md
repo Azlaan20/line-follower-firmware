@@ -14,7 +14,7 @@ Firmware in C++ for a small robot that follows a line with five infrared sensors
 
 The robot should follow the line and stop safely if it cannot. It completed all 1,400 new simulated tracks without a fault. With a broken sensor it finished or stopped in all 2,800 runs.
 
-The robot from 2023 was built in a team of three. This firmware is a solo project, developed with AI-assisted programming tools, in C++11 for Arduino with the AVR timers and watchdog. I learned to keep control code and hardware apart, so that the program can be tested without the robot.
+The robot from 2023 was built in a team of three. This firmware is a separate project from 2026, in C++11 for Arduino with the AVR timers and watchdog. I learned to keep control code and hardware apart, so that the program can be tested without the robot.
 
 ## Results
 
