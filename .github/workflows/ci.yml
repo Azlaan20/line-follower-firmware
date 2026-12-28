@@ -16,6 +16,11 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with: { persist-credentials: false }
       - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+      - name: The affected Pillow module is not used
+        run: |
+          if git grep -n ImageMath -- '*.py' '*.ipynb'; then exit 1; fi
+      # Pillow ImageMath division crash: fixed in Pillow 13.1.0, not released yet, ImageMath is not used here (see SECURITY.md)
+      - run: uvx pip-audit --disable-pip --require-hashes -r requirements.txt --ignore-vuln CVE-2026-137940
       - run: uv venv --python 3.12 && uv pip sync requirements.txt
       - run: uv run --no-project ruff check tools
       - run: uv run --no-project python tools/freeze.py
